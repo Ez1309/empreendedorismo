@@ -1,0 +1,349 @@
+## 3. Formalização Empresarial Simulada
+
+> ⚠️ **AVISO:** toda a Seção 3 e os Apêndices A e B têm finalidade **exclusivamente acadêmica e simulada**. Nenhum documento foi protocolado na JUCEMG, na Receita Federal ou na Prefeitura de Lavras, e nenhum possui valor jurídico. Nomes de sócios aparecem apenas para identificar o grupo; CPFs, RGs e endereços são fictícios.
+
+### 3.1. Formalização Empresarial Simulada e Estrutura Escolhida (Tópicos 25 e 26 do Relatório)
+
+#### Tópico 25 — Visão geral da formalização simulada
+
+Nesta etapa, o grupo simulou a transformação do projeto acadêmico **Acomoda UFLA** em uma empresa legalmente constituída. O exercício responde a quatro perguntas: (i) qual tipo de empresa comporta os quatro fundadores; (ii) como o capital e o controle seriam divididos; (iii) quais atividades econômicas (CNAEs) a empresa poderia exercer; e (iv) quais passos seriam necessários para abri-la em Lavras/MG.
+
+As premissas da simulação são:
+
+| Item | Definição simulada |
+|---|---|
+| Nome empresarial | **Acomoda UFLA LTDA**  |
+| Natureza jurídica | Sociedade Empresária Limitada (LTDA) |
+| Porte / regime | Microempresa (ME), optante pelo Simples Nacional |
+| Sede | Lavras/MG (endereço fictício) |
+| Sócios | 4 fundadores, 25% do capital cada |
+| Atividade central | Plataforma digital de anúncios de moradia estudantil, financiada por publicidade B2B hiperlocal |
+| Produtos jurídicos da etapa | Contrato Social (Apêndice A) e Acordo de Fundadores (Apêndice B) |
+
+#### Tópico 26 — Estrutura empresarial escolhida e justificativa
+
+A escolha recai sobre a **Sociedade Empresária Limitada (LTDA), enquadrada como Microempresa (ME) no Simples Nacional**. As alternativas analisadas foram:
+
+| Alternativa | Sócios permitidos | Responsabilidade do titular | Adequação ao Acomoda UFLA |
+|---|---|---|---|
+| **MEI** | Apenas 1 titular; não admite sócio | Ilimitada (confunde-se com o patrimônio pessoal) | ❌ Inviável: somos 4 fundadores, e as atividades de portal, software e publicidade não constam entre as permitidas ao MEI. O teto de faturamento anual (R$ 81 mil) também limita o crescimento. |
+| **Empresário Individual (EI)** | Apenas 1 titular | Ilimitada | ❌ Inviável: um único titular e nenhuma proteção patrimonial. |
+| **SLU** (Sociedade Limitada Unipessoal) | Apenas 1 sócio | Limitada ao capital | ❌ Inviável: foi criada para um único sócio (Lei nº 13.874/2019). |
+| **Sociedade Anônima (S.A.)** | 2 ou mais acionistas | Limitada às ações | ❌ Desproporcional: exige estrutura de governança, publicações e custo incompatíveis com uma startup em fase inicial. |
+| **Inova Simples** (art. 65-A da LC 123/2006) | Regime facilitado para empresas que testam um modelo de negócio inovador | Depende do tipo societário adotado | ⚠️ Possível como etapa inicial: abertura simplificada e limite de receita bruta de R$ 81 mil/ano, mas com prazo máximo de enquadramento e necessidade de migração posterior. |
+| **LTDA (ME / Simples Nacional)** | 2 ou mais sócios | **Limitada ao valor das quotas** (art. 1.052 do Código Civil) | ✅ **Escolhida.** |
+
+**Por que a LTDA é a melhor opção:**
+
+1. **Comporta os quatro sócios** em partes iguais, o que reflete a divisão real de trabalho do grupo.
+2. **Protege o patrimônio pessoal.** A responsabilidade de cada sócio fica restrita ao valor de suas quotas, desde que o capital esteja integralizado. Isso importa porque a plataforma intermedeia anúncios de terceiros e está sujeita a riscos como anúncios falsos e golpes.
+3. **Permite o Simples Nacional.** Uma ME pode ter receita bruta anual de até R$ 360 mil (LC 123/2006), faixa compatível com os cenários de receita do Ano 1 (Tópico 34), e recolhe os tributos em guia única (DAS).
+4. **Aceita os CNAEs pretendidos** (Tópico 28), inclusive o de portais de internet (6319-4/00), que não é permitido ao MEI.
+5. **Facilita a futura captação e a entrada ou saída de sócios** por simples cessão de quotas, com regras já previstas no Acordo de Fundadores.
+
+**Sobre o Inova Simples:** o grupo o considera uma alternativa válida para a fase de testes do modelo de negócio, por simplificar a abertura. A opção direta pela LTDA/ME, porém, evita uma migração posterior de regime. Ela também consolida desde o início a sociedade, a cessão da propriedade intelectual (Tópico 31) e o Acordo de Fundadores. Se a empresa fosse aberta antes de qualquer receita, o Inova Simples deveria ser reavaliado.
+
+**Enquadramento no Simples Nacional:** não identificamos vedação do art. 17 da LC 123/2006 para a estrutura proposta (sócios pessoas físicas, sem participação em outras empresas e sem atividade vedada). A definição entre o **Anexo III** e o **Anexo V** (Fator R) é tratada no Tópico 34.
+
+---
+
+### 3.2. Quadro Societário e Capital Social Simulado (Tópico 27 do Relatório)
+
+#### Capital social e quotas
+
+O capital social simulado é de **R$ 4.000,00**, dividido em **4.000 quotas de R$ 1,00**, integralizado **à vista, em moeda corrente nacional**, no ato da constituição. O Código Civil proíbe que o capital da LTDA seja integralizado com prestação de serviços (art. 1.055, § 2º). Por isso, o trabalho de desenvolvimento dos fundadores **não** compõe o capital. Esse trabalho é regulado pelo Acordo de Fundadores (Apêndice B) e pela cessão de propriedade intelectual.
+
+| Sócio | GitHub | Quotas | Participação | Capital (R$) | Integralização | Área de atuação |
+|---|---|---:|---:|---:|---|---|
+| Ezequiel Dominguez Santos | @Ez1309 | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Tecnologia e Produto |
+| Lucas Emanuel Neves de Sousa | @lucasensousa | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Jurídico-societário e Operações |
+| Nicolas Matheus Lima Oliveira | @nicolas-mtheus | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Dados, Privacidade e Design/UX |
+| Anthony Jose da Silva | @AnthonyJSilva03 | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Comercial e Financeiro |
+| **Total** | | **4.000** | **100%** | **4.000,00** | | |
+
+> O valor de R$ 4.000,00 é simbólico e cobre as despesas iniciais de abertura e operação enxuta, já que o MVP roda a custo zero (Tópico 22). O capital efetivo seria dimensionado com a estrutura de custos do Tópico 24.
+
+#### Administração
+
+- **Modelo adotado:** administração **exercida pelos quatro sócios**, cada um com atribuição por área (tabela acima). Atos do dia a dia dentro da própria área podem ser praticados individualmente.
+- **Atos que exigem assinatura de dois administradores:** contratos de valor relevante, oneração ou venda de ativos, contratação de empregados e acesso a contas bancárias acima do limite definido em ata.
+- **Representação perante terceiros e órgãos públicos:** **Lucas** como administrador de referência para atos societários e registrais, por conduzir a formalização. Isso não o torna controlador: todos mantêm 25% e igual poder de voto.
+- **Pró-labore:** não há pró-labore na fase pré-receita. A remuneração mensal dos administradores só começa quando a receita do Ano 1 atingir o ponto de equilíbrio (Tópico 24). Quando houver, será de ao menos um salário mínimo por administrador, com o INSS correspondente, e esse valor influencia o Fator R (Tópico 34).
+- **Lucros:** distribuídos proporcionalmente às quotas, após constituição das reservas deliberadas pelos sócios.
+
+#### Deliberações
+
+Com quatro sócios de 25%, qualquer decisão ordinária ou alteração do contrato social depende de **mais da metade do capital social** (art. 1.076 do Código Civil, com redação dada pela Lei nº 14.451/2022), o que, na nossa divisão societária, equivale na prática a **pelo menos três votos (75%)**. O risco dessa estrutura é o **empate de 2 × 2**. Por isso o Acordo de Fundadores (Apêndice B, cláusula 7) prevê um procedimento de resolução de impasses.
+
+---
+
+### 3.3. Objeto Social e Pesquisa de CNAEs (Tópico 28 do Relatório)
+
+Os códigos foram pesquisados conforme a classificação **CNAE-Subclasses 2.3 (CONCLA/IBGE)**.
+
+| Papel | CNAE | Descrição oficial | Por que se aplica ao Acomoda UFLA | Observação tributária |
+|---|---|---|---|---|
+| **Principal** | **6319-4/00** | Portais, provedores de conteúdo e outros serviços de informação na internet | A plataforma é um portal de anúncios de moradia. Esse CNAE compreende a operação de portais de internet e a disponibilização de página de publicidade na internet. | Sujeito ao Fator R (Anexo III ou V). Não permitido ao MEI. |
+| Secundário 1 | **6203-1/00** | Desenvolvimento e licenciamento de programas de computador não customizáveis | O produto é um software próprio (SPA React), com possível licenciamento futuro, inclusive para outras universidades. | Fator R: confirmar com contador. |
+| Secundário 2 | **7319-0/03** | Marketing direto | Cobre ações de marketing e divulgação segmentada para comércios locais. | Anexo III; não sujeito ao Fator R. Não permitido ao MEI. |
+| Secundário 3 | **7319-0/99** | Outras atividades de publicidade não especificadas anteriormente | Abrange a venda de espaços publicitários e destaques B2B hiperlocais que não se enquadram nos demais códigos. | Confirmar anexo com contador. |
+
+**CNAEs analisados e descartados:**
+
+- **6821-8/01 e 6821-8/02 (corretagem imobiliária):** descartados de propósito. O Acomoda UFLA **não intermedeia contratos nem cobra comissão**; apenas publica anúncios e leva o estudante ao contato direto no WhatsApp. Declarar atividade de corretagem contradiria os Termos de Uso (Apêndice C) e poderia atrair exigências do sistema COFECI/CRECI.
+- **6201-5/01 (desenvolvimento de programas sob encomenda):** descartado por ora, pois o modelo não é vender software customizado a clientes. Pode ser incluído se surgir demanda de adaptação para terceiros.
+- **6311-9/00 (tratamento de dados, provedores de aplicação e hospedagem):** mantido como possibilidade futura, caso a empresa passe a oferecer a plataforma como serviço (SaaS) a terceiros.
+
+**Redação do Objeto Social (simulada):**
+
+> A sociedade tem por objeto: (a) a operação de portal e plataforma digital de divulgação de anúncios de moradia estudantil e de conteúdo de informação na internet, sem intermediação, corretagem ou participação em contratos de locação; (b) o desenvolvimento e o licenciamento de programas de computador não customizáveis; (c) a prestação de serviços de marketing direto; e (d) a comercialização de espaços publicitários em meio digital e outras atividades de publicidade não especificadas anteriormente.
+
+---
+
+### 3.4. Fluxo Pesquisado para Abertura da Empresa em Lavras/MG (Tópico 29 do Relatório)
+
+Fluxo pesquisado nos portais da **JUCEMG**, da **Redesim** (Gov.br) e da **Prefeitura Municipal de Lavras**. O processo é digital e começa pelo Portal de Serviços da JUCEMG, com login Gov.br.
+
+| # | Etapa | Órgão / sistema | O que fazer | Resultado |
+|---|---|---|---|---|
+| 1 | **Consulta Prévia de Viabilidade** | JUCEMG / Redesim | Acessar o Portal de Serviços com a conta Gov.br e abrir uma nova viabilidade. Informar o nome empresarial (*Acomoda UFLA LTDA*), o endereço em Lavras e os CNAEs. O sistema verifica se o nome está disponível e se a atividade pode ser exercida naquele endereço, junto à Prefeitura. | **Protocolo de viabilidade** (número único) |
+| 2 | **DBE (Documento Básico de Entrada)** | Receita Federal, via Redesim | Preencher o DBE com os dados da empresa e dos sócios, informando o protocolo da etapa 1. | Protocolo do DBE |
+| 3 | **Contrato Social e registro** | JUCEMG (Registro Digital) | Elaborar o Contrato Social (o modelo padrão da JUCEMG é facultativo; ver Apêndice A), assiná-lo digitalmente pelos sócios com Gov.br e enviá-lo pelo "Registro Digital". | Processo em análise na Junta |
+| 4 | **CNPJ e NIRE** | JUCEMG / Receita Federal | Após o deferimento, a empresa recebe o **NIRE** (registro na Junta) e o **CNPJ**. | Empresa constituída |
+| 5 | **Inscrição Municipal e Alvará** | Prefeitura de Lavras | Obter a Inscrição Municipal (cadastro de prestador de serviços de ISS) e regularizar o Alvará de Funcionamento. | Inscrição municipal e licença |
+| 6 | **Simples Nacional e NFS-e** | Portal do Simples Nacional / Prefeitura de Lavras | Optar pelo Simples Nacional e solicitar o credenciamento para emitir a NFS-e. | Empresa no Simples; apta a emitir nota |
+
+**Pontos de atenção:**
+
+- **Alvará e baixo risco.** A Lei da Liberdade Econômica (Lei nº 13.874/2019) dispensa ou simplifica o licenciamento prévio de atividades de baixo risco. A atividade do Acomoda UFLA é digital, sem atendimento ao público e sem estoque, o que a aproxima dessa categoria. A classificação de risco e a regra para uso de endereço residencial ou de escritório virtual devem ser **confirmadas com a Prefeitura de Lavras** na consulta de viabilidade, pois dependem do zoneamento e da adesão do município ao programa *Redesim + Livre*, da JUCEMG.
+- **Opção pelo Simples Nacional.** Para empresas recém-abertas, a opção deve ser feita no prazo de até **30 dias** contados do último deferimento de inscrição (municipal ou estadual, quando exigidas) e dentro de 180 dias da abertura do CNPJ.
+- **NFS-e.** A Prefeitura de Lavras comunicou que, a partir de 01/01/2026, as notas fiscais de serviço eletrônicas seguem o **padrão nacional**. O credenciamento exige inscrição municipal ativa e, em alguns casos, certificado digital. A emissão simulada da primeira nota está no Tópico 36.
+- **Custos de abertura (a quantificar):** taxa de registro na JUCEMG (conforme tabela vigente), certificado digital e honorários de contador. Esses valores entram na estrutura de custos do Ano 1 (Tópico 24).
+- **Nome empresarial e sigla "UFLA".** A adoção definitiva do nome empresarial *Acomoda UFLA LTDA* na consulta de viabilidade da JUCEMG e perante o INPI depende de verificação de disponibilidade e de eventual autorização institucional para uso da sigla da universidade, conforme analisado no **Tópico 30** (podendo ser adotada razão social alternativa, como *Acomoda Campus Tecnologia LTDA*, em caso de operação comercial real).
+- **Ordem prática.** Todas as etapas devem ocorrer **depois** da assinatura do Acordo de Fundadores (Apêndice B), para que vesting, cessão de PI e regras de saída já estejam valendo quando a empresa passar a existir.
+
+#### Fontes e referências normativas desta seção
+
+- Código Civil (Lei nº 10.406/2002), arts. 997, 1.052 a 1.087 (com alterações da Lei nº 14.451/2022).
+- Lei Complementar nº 123/2006 (Estatuto da ME/EPP e Simples Nacional), arts. 3º, 17 e 65-A; Lei Complementar nº 182/2021 (Marco Legal das Startups).
+- Lei nº 13.874/2019 (Declaração de Direitos de Liberdade Econômica).
+- Lei nº 11.598/2007 (Redesim).
+- Lei nº 9.609/1998 (Lei do Software), em conexão com a cessão de PI.
+- CONCLA/IBGE — busca online de CNAE: <https://concla.ibge.gov.br/busca-online-cnae.html>
+- JUCEMG — Solicitar abertura de uma empresa: <https://jucemg.mg.gov.br/servicos/14/SOLICITAR+ABERTURA+DE+UMA+EMPRESA>
+- Governo de Minas — Consultar viabilidade: <https://www.mg.gov.br/servico/consultar-viabilidade>
+- Gov.br — Redesim: <https://www.gov.br/empresas-e-negocios/pt-br/redesim>
+- Prefeitura Municipal de Lavras: <https://www.lavras.mg.gov.br>
+
+---
+
+---
+
+## 7. Apêndices
+
+### Apêndice A — Contrato Social Acadêmico Simulado
+
+> ⚠️ **DOCUMENTO ACADÊMICO SIMULADO — SEM VALOR JURÍDICO.** Dados pessoais fictícios. Não protocolado em nenhum órgão.
+
+**CONTRATO SOCIAL DA ACOMODA UFLA LTDA**
+
+Pelo presente instrumento particular, os abaixo qualificados:
+
+1. **EZEQUIEL DOMINGUEZ SANTOS**, brasileiro, solteiro, estudante de Sistemas de Informação e desenvolvedor de software, portador do RG nº 00.000.000 SSP/MG e do CPF nº 000.000.000-00, residente e domiciliado em Lavras/MG, na Rua Fictícia A, nº 101, Centro, CEP 37200-000;
+2. **LUCAS EMANUEL NEVES DE SOUSA**, brasileiro, solteiro, estudante de Sistemas de Informação e desenvolvedor de software, portador do RG nº 11.111.111 SSP/MG e do CPF nº 111.111.111-11, residente e domiciliado em Lavras/MG, na Rua Fictícia B, nº 202, Centro, CEP 37200-000;
+3. **NICOLAS MATHEUS LIMA OLIVEIRA**, brasileiro, solteiro, estudante de Sistemas de Informação e designer de produto, portador do RG nº 22.222.222 SSP/MG e do CPF nº 222.222.222-22, residente e domiciliado em Lavras/MG, na Rua Fictícia C, nº 303, Centro, CEP 37200-000;
+4. **ANTHONY JOSE DA SILVA**, brasileiro, solteiro, estudante de Sistemas de Informação e analista de negócios, portador do RG nº 33.333.333 SSP/MG e do CPF nº 333.333.333-33, residente e domiciliado em Lavras/MG, na Rua Fictícia D, nº 404, Centro, CEP 37200-000;
+
+resolvem constituir uma **Sociedade Empresária Limitada**, regida pelos arts. 1.052 a 1.087 do Código Civil (Lei nº 10.406/2002) e pelas cláusulas seguintes:
+
+**CLÁUSULA 1ª — DENOMINAÇÃO E SEDE**
+1.1. A sociedade gira sob o nome empresarial **ACOMODA UFLA LTDA**.
+1.2. A sede é em Lavras, Estado de Minas Gerais, na Rua Exemplo, nº 100, Centro, CEP 37200-000.
+1.3. A sociedade poderá abrir filiais ou outros estabelecimentos em qualquer localidade, por deliberação dos sócios.
+
+**CLÁUSULA 2ª — OBJETO SOCIAL**
+2.1. A sociedade tem por objeto: (a) a operação de portal e plataforma digital de divulgação de anúncios de moradia estudantil e de conteúdo de informação na internet, sem intermediação, corretagem ou participação em contratos de locação; (b) o desenvolvimento e o licenciamento de programas de computador não customizáveis; (c) a prestação de serviços de marketing direto; e (d) a comercialização de espaços publicitários em meio digital e outras atividades de publicidade não especificadas anteriormente.
+2.2. As atividades correspondem aos seguintes códigos CNAE: **6319-4/00** (principal); **6203-1/00**, **7319-0/03** e **7319-0/99** (secundárias).
+
+**CLÁUSULA 3ª — INÍCIO E PRAZO**
+3.1. A sociedade inicia suas atividades na data do arquivamento deste contrato na Junta Comercial e tem prazo de duração indeterminado.
+
+**CLÁUSULA 4ª — CAPITAL SOCIAL E QUOTAS**
+4.1. O capital social é de **R$ 4.000,00 (quatro mil reais)**, dividido em **4.000 (quatro mil) quotas** no valor nominal de R$ 1,00 (um real) cada, totalmente subscrito e integralizado neste ato, em moeda corrente nacional, assim distribuído:
+
+| Sócio | Quotas | Valor (R$) | Participação |
+|---|---:|---:|---:|
+| Ezequiel Dominguez Santos | 1.000 | 1.000,00 | 25% |
+| Lucas Emanuel Neves de Sousa | 1.000 | 1.000,00 | 25% |
+| Nicolas Matheus Lima Oliveira | 1.000 | 1.000,00 | 25% |
+| Anthony Jose da Silva | 1.000 | 1.000,00 | 25% |
+| **Total** | **4.000** | **4.000,00** | **100%** |
+
+4.2. Cada quota é indivisível em relação à sociedade e dá direito a um voto nas deliberações sociais.
+4.3. A responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social (art. 1.052 do Código Civil).
+4.4. O capital não poderá ser integralizado com prestação de serviços (art. 1.055, § 2º, do Código Civil).
+
+**CLÁUSULA 5ª — ADMINISTRAÇÃO**
+5.1. A administração da sociedade cabe aos quatro sócios, que ficam designados **administradores**, cada qual com atribuição na respectiva área de atuação, conforme o Acordo de Fundadores.
+5.2. Cada administrador pode praticar isoladamente os atos de gestão ordinária dentro de sua área. A prática dos atos abaixo exige a assinatura **conjunta de dois administradores**: (a) contratos de valor superior ao limite fixado em ata de reunião de sócios; (b) alienação ou oneração de bens do ativo permanente e da propriedade intelectual; (c) contratação e demissão de empregados; (d) prestação de garantias; e (e) movimentação bancária acima do limite fixado em ata.
+5.3. É **vedado** aos administradores usar a denominação social em negócios estranhos ao objeto social, em fiança, aval ou favor de terceiros.
+5.4. O sócio **Lucas Emanuel Neves de Sousa** representa a sociedade perante a Junta Comercial, a Receita Federal e a Prefeitura nos atos de registro e cadastro.
+5.5. Os administradores declaram, sob as penas da lei, que não estão impedidos de exercer a administração por condenação criminal ou por outra causa legal (art. 1.011, § 1º, do Código Civil).
+
+**CLÁUSULA 6ª — PRÓ-LABORE**
+6.1. Os administradores poderão receber pró-labore mensal, fixado em reunião de sócios, observada a capacidade de caixa da sociedade e a legislação previdenciária e tributária.
+6.2. Enquanto não houver deliberação em contrário, **não será paga remuneração** aos administradores.
+
+**CLÁUSULA 7ª — EXERCÍCIO SOCIAL E LUCROS**
+7.1. O exercício social termina em 31 de dezembro de cada ano, quando serão levantados o balanço patrimonial e o resultado econômico.
+7.2. Os lucros apurados serão distribuídos entre os sócios na **proporção de suas quotas**, depois de constituídas as reservas deliberadas pelos sócios.
+7.3. Os sócios respondem pelas perdas apuradas, na proporção de suas quotas, até o limite do capital social.
+
+**CLÁUSULA 8ª — DELIBERAÇÕES**
+8.1. As deliberações dos sócios são tomadas em reunião ou por assinatura eletrônica em ata, com a aprovação de **mais da metade do capital social**, ou seja, **ao menos três sócios**.
+8.2. A modificação deste contrato, a incorporação, fusão ou dissolução e a nomeação ou destituição de administradores exigem aprovação de **mais da metade do capital social** (art. 1.076 do Código Civil, com redação dada pela Lei nº 14.451/2022), o que, com quatro sócios de 25%, corresponde a **ao menos três sócios (75%)**.
+8.3. Persistindo **empate** em qualquer deliberação, aplica-se o procedimento de resolução de impasses do Acordo de Fundadores.
+
+**CLÁUSULA 9ª — CESSÃO DE QUOTAS E DIREITO DE PREFERÊNCIA**
+9.1. Nenhum sócio poderá ceder, onerar ou transferir suas quotas a terceiros sem a **anuência dos demais sócios**, por escrito, o que afasta a regra supletiva do art. 1.057 do Código Civil.
+9.2. Os demais sócios têm **direito de preferência**, na proporção de suas quotas, em igualdade de condições, a ser exercido em até 30 (trinta) dias da comunicação da proposta.
+9.3. As quotas estão sujeitas às regras de vesting, direito de compra e saída previstas no Acordo de Fundadores, que os sócios se obrigam a cumprir.
+
+**CLÁUSULA 10ª — RETIRADA, EXCLUSÃO, FALECIMENTO E APURAÇÃO DE HAVERES**
+10.1. O sócio que desejar se retirar deverá notificar os demais com antecedência mínima de **60 (sessenta) dias**.
+10.2. Pode ser **excluído** o sócio que, por falta grave, ponha em risco a continuidade da empresa (justa causa), por deliberação de sócios que representem mais da metade do capital, após ciência e prazo de 10 (dez) dias para defesa (art. 1.085 do Código Civil).
+10.3. Em caso de falecimento, a sociedade continuará com os sócios remanescentes, e os herdeiros receberão o valor das quotas, apurado nos termos da cláusula 10.4, salvo acordo diverso.
+10.4. Nas hipóteses desta cláusula, os haveres serão apurados com base em **balanço de determinação** levantado na data do evento e pagos em até **12 (doze) parcelas mensais**, iguais e sucessivas, sem prejuízo das regras específicas de *good leaver* e *bad leaver* do Acordo de Fundadores.
+
+**CLÁUSULA 11ª — ENQUADRAMENTO**
+11.1. Os sócios declaram que a sociedade se enquadra como **Microempresa (ME)** nos termos da Lei Complementar nº 123/2006, e que não estão incursos em nenhuma vedação à opção pelo **Simples Nacional**.
+
+**CLÁUSULA 12ª — DECLARAÇÃO DE DESIMPEDIMENTO**
+12.1. Os sócios declaram, sob as penas da lei, que não estão impedidos de exercer atividade empresária, nem condenados por crime que vede o acesso à atividade mercantil.
+
+**CLÁUSULA 13ª — FORO**
+13.1. Fica eleito o foro da **Comarca de Lavras/MG** para dirimir quaisquer controvérsias oriundas deste contrato, com renúncia a qualquer outro, por mais privilegiado que seja.
+
+E, por estarem justos e contratados, assinam este instrumento, de forma digital, em uma via, na presença de duas testemunhas.
+
+Lavras/MG, 01 de dezembro de 2026.
+
+| Sócio | Assinatura |
+|---|---|
+| Ezequiel Dominguez Santos (CPF 000.000.000-00) | _______________________ |
+| Lucas Emanuel Neves de Sousa (CPF 111.111.111-11) | _______________________ |
+| Nicolas Matheus Lima Oliveira (CPF 222.222.222-22) | _______________________ |
+| Anthony Jose da Silva (CPF 333.333.333-33) | _______________________ |
+
+Testemunhas: 1) ______________________ (CPF 444.444.444-44) 2) ______________________ (CPF 555.555.555-55)
+
+---
+
+### Apêndice B — Acordo de Fundadores Simulado
+
+> ⚠️ **DOCUMENTO ACADÊMICO SIMULADO — SEM VALOR JURÍDICO.**
+
+**ACORDO DE FUNDADORES DA ACOMODA UFLA LTDA**
+
+**Partes:** Ezequiel Dominguez Santos, Lucas Emanuel Neves de Sousa, Nicolas Matheus Lima Oliveira e Anthony Jose da Silva (os "**Fundadores**"), titulares de 25% das quotas cada, e a **Acomoda UFLA LTDA** (a "**Sociedade**"), como interveniente anuente.
+
+**Considerandos:** (i) os Fundadores desenvolveram em conjunto, durante a disciplina de Empreendedorismo em Sistemas de Informação (UFLA, 2026/2), o projeto Acomoda UFLA; (ii) desejam constituir a Sociedade e regular suas relações; e (iii) pretendem evitar conflitos típicos de startups, como a saída antecipada de um sócio levando consigo parte relevante da empresa.
+
+**CLÁUSULA 1 — PAPÉIS E DEDICAÇÃO**
+
+1.1. Cada Fundador assume as responsabilidades abaixo, sem prejuízo de colaboração entre áreas:
+
+| Fundador | Papel | Responsabilidades principais |
+|---|---|---|
+| Ezequiel | Tecnologia e Produto | Arquitetura, desenvolvimento, infraestrutura, propriedade intelectual do software, licenças |
+| Lucas | Jurídico-societário e Operações | Formalização, contratos, relacionamento com órgãos públicos, rotinas operacionais |
+| Nicolas | Dados, Privacidade e Design/UX | LGPD, marca, ética, identidade visual, experiência do usuário, material de divulgação |
+| Anthony | Comercial e Financeiro | Prospecção de anunciantes, precificação, caixa, tributos, métricas |
+
+1.2. **Dedicação mínima:** cada Fundador se compromete com **8 (oito) horas semanais**, podendo ser requisitado a até **16 (dezesseis) horas semanais** nos períodos de pico (início de semestre e SISU), respeitada a grade acadêmica.
+1.3. Os Fundadores se reunirão ao menos **a cada 15 dias** para acompanhar metas e pendências.
+1.4. O descumprimento reiterado da dedicação, após notificação e prazo de 30 dias para regularização, é causa de saída como *bad leaver* (cláusula 4.4).
+
+**CLÁUSULA 2 — VESTING E CLIFF**
+
+2.1. As quotas de cada Fundador ficam sujeitas a **vesting reverso**: são subscritas e integralizadas desde o início, mas **só se consolidam definitivamente** de forma gradual, conforme o tempo de permanência e contribuição.
+2.2. **Prazo de vesting: 36 (trinta e seis) meses**, contados da data de constituição da Sociedade (a "**Data-Base**").
+2.3. **Cliff de 6 (seis) meses:** antes de completar 6 meses a partir da Data-Base, nenhuma quota se consolida. Ao completar o cliff, consolidam-se **6/36 (16,67%)** das quotas do Fundador. Após isso, consolida-se **1/36 por mês**, até a totalidade.
+2.4. As quotas ainda não consolidadas (as "**Quotas Não Consolidadas**") ficam sujeitas à **opção de compra** da cláusula 4, e o Fundador mantém os direitos políticos e econômicos sobre elas enquanto permanecer na Sociedade.
+2.5. **Aceleração:** em caso de venda da Sociedade ou de seu controle a terceiro, ou de dissolução do projeto por decisão unânime, as quotas remanescentes se consolidam integralmente.
+2.6. **Licença acadêmica:** o afastamento por intercâmbio, estágio obrigatório ou licença de saúde, devidamente comunicado e de até 6 meses, **não** interrompe o vesting. O que exceder será deliberado pelos demais Fundadores.
+
+| Tempo desde a Data-Base | Quotas consolidadas (de 1.000 por Fundador) |
+|---|---:|
+| Antes de 6 meses | 0 |
+| 6 meses (cliff) | 167 (16,67%) |
+| 12 meses | 333 (33,33%) |
+| 24 meses | 667 (66,67%) |
+| 36 meses | 1.000 (100%) |
+
+**CLÁUSULA 3 — SAÍDA DO FUNDADOR: *GOOD LEAVER* E *BAD LEAVER***
+
+3.1. É ***good leaver*** o Fundador que deixa a Sociedade por: (a) morte ou invalidez permanente; (b) problema de saúde grave e comprovado; (c) conclusão de curso, mudança de cidade ou outro motivo acadêmico ou profissional legítimo, **sem** violar esta cláusula e com aviso prévio de 60 dias; (d) exclusão sem justa causa; ou (e) acordo mútuo com os demais.
+3.2. É ***bad leaver*** o Fundador que: (a) descumpre reiteradamente as obrigações de dedicação (cláusula 1.4); (b) comete fraude, desvio de recursos ou abuso de confiança; (c) viola a confidencialidade, a cessão de PI ou a não concorrência; (d) é excluído com justa causa (art. 1.085 do Código Civil); ou (e) abandona o projeto sem aviso prévio de 60 dias.
+
+**CLÁUSULA 4 — OPÇÃO DE COMPRA E PREÇO NA SAÍDA**
+
+4.1. Na saída de um Fundador, a Sociedade ou os demais Fundadores (na proporção de suas quotas) poderão exercer **opção de compra**, em até 60 dias da data da saída.
+
+| Hipótese | Quotas Não Consolidadas | Quotas já consolidadas |
+|---|---|---|
+| ***Good leaver*** | Compra pelo **valor nominal** (R$ 1,00 por quota) | O Fundador **mantém** as quotas consolidadas ou as vende pelo **valor justo**, a seu critério e respeitada a preferência dos demais |
+| ***Bad leaver*** | Compra pelo **valor nominal** | Compra com **deságio de 50%** sobre o valor justo |
+
+4.2. **Valor justo:** apurado por balanço de determinação ou, se discutido, por avaliador independente escolhido de comum acordo, cujos custos serão divididos entre as partes.
+4.3. **Pagamento:** em até **12 parcelas mensais**, iguais e sucessivas, a partir de 30 dias após a transferência das quotas.
+4.4. Exercida a opção, o Fundador que sai **renuncia ao cargo de administrador** e assina a alteração contratual em até 10 dias.
+
+**CLÁUSULA 5 — CESSÃO DE PROPRIEDADE INTELECTUAL**
+
+5.1. Todo o **código-fonte, design, interfaces, marcas, bases de dados, documentação e demais obras** criados pelos Fundadores para o Acomoda UFLA, antes ou depois da constituição da Sociedade, são **cedidos de forma total, irrevogável, irretratável e gratuita à Sociedade**, em caráter definitivo, para todo o território nacional e pelo prazo de proteção legal.
+5.2. Os Fundadores, atualmente em **cotitularidade** sobre o software desenvolvido na disciplina, **cedem à Sociedade, em conjunto**, os direitos patrimoniais correspondentes, nos termos da Lei nº 9.609/1998 e da Lei nº 9.610/1998. A cessão dos direitos patrimoniais se formaliza por escrito, e o **Registro de Programa de Computador no INPI** (Tópico 31) deve indicar a Sociedade como titular.
+5.3. Ficam resguardados os **direitos morais** de autoria, que são inalienáveis, e o direito de cada Fundador de citar o projeto em seu portfólio, com a indicação de autoria.
+5.4. Ferramentas e bibliotecas de código aberto utilizadas continuam regidas por suas próprias licenças (Tópico 32).
+5.5. **Declaração UFLA:** os Fundadores declaram que o software foi desenvolvido por iniciativa própria, em atividade acadêmica, sem uso de recursos protegidos ou de infraestrutura restrita da UFLA. Se isso for questionado, as partes verificarão a política de propriedade intelectual da instituição antes de qualquer comercialização.
+
+**CLÁUSULA 6 — CONFIDENCIALIDADE E NÃO CONCORRÊNCIA**
+
+6.1. Os Fundadores manterão sigilo sobre informações não públicas da Sociedade (estratégia, dados de anunciantes e usuários, código não publicado, finanças) durante a vigência deste acordo e por **5 (cinco) anos** após a saída. Dados pessoais seguem a LGPD (Tópico 33).
+6.2. Não se consideram confidenciais as informações já públicas (ex.: o repositório aberto do MVP) ou exigidas por ordem judicial ou autoridade.
+6.3. **Não concorrência e não aliciamento:** por **12 (doze) meses** após a saída, o ex-Fundador não poderá, em Lavras/MG, explorar plataforma concorrente de anúncios de moradia estudantil, nem aliciar anunciantes ou colaboradores da Sociedade.
+
+**CLÁUSULA 7 — RESOLUÇÃO DE IMPASSES (*DEADLOCK*)**
+
+7.1. Com quatro sócios de 25% cada, pode ocorrer empate de 2 × 2 em decisões relevantes. Nesse caso, seguem-se, em ordem:
+   a) **Reunião de conciliação** entre os Fundadores, em até 7 dias;
+   b) persistindo o empate, **mediação** com mediador independente (Lei nº 13.140/2015), em até 30 dias;
+   c) persistindo, se a decisão for essencial à continuidade da empresa, qualquer lado poderá oferecer a compra das quotas do outro (**cláusula de compra e venda forçada**): o lado ofertante indica um preço por quota, e o outro lado decide, em 15 dias, se **compra ou vende** ao mesmo preço;
+   d) se nenhuma solução for alcançada, os Fundadores podem deliberar a **dissolução** da Sociedade.
+7.2. Enquanto durar o impasse, a administração se limita a atos ordinários, preservando o caixa e o serviço ao usuário.
+
+**CLÁUSULA 8 — NOVOS SÓCIOS E EVENTOS DE LIQUIDEZ**
+
+8.1. **Preferência:** em venda de quotas, os demais Fundadores têm preferência proporcional.
+8.2. **Tag-along:** se Fundadores que detenham mais de 50% do capital venderem suas quotas a terceiro, os demais podem vender nas mesmas condições.
+8.3. **Drag-along:** se Fundadores que detenham **75%** do capital aprovarem a venda total da Sociedade, os demais devem vender nas mesmas condições.
+8.4. A entrada de **novos sócios** (inclusive investidores ou colaboradores com opção de quotas) depende de aprovação de três quartos do capital e da adesão ao presente acordo.
+
+**CLÁUSULA 9 — VIGÊNCIA E HIERARQUIA**
+
+9.1. Este acordo vigora enquanto os Fundadores forem sócios e se aplica às suas relações internas. Em caso de conflito com o Contrato Social **perante terceiros**, prevalece o Contrato Social, e os Fundadores devem alterá-lo para refletir este acordo.
+9.2. Alterações exigem a assinatura de todos os Fundadores.
+
+**CLÁUSULA 10 — LEI APLICÁVEL E FORO**
+
+10.1. Este acordo é regido pelas leis brasileiras. Fica eleito o foro da Comarca de Lavras/MG, após tentativa de mediação conforme a cláusula 7.
+
+Lavras/MG, 01 de dezembro de 2026.
+
+| Fundador | Assinatura |
+|---|---|
+| Ezequiel Dominguez Santos | _______________________ |
+| Lucas Emanuel Neves de Sousa | _______________________ |
+| Nicolas Matheus Lima Oliveira | _______________________ |
+| Anthony Jose da Silva | _______________________ |
+| **Acomoda UFLA LTDA** (interveniente anuente) | _______________________ |
