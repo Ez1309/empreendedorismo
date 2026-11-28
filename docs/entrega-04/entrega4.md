@@ -2,9 +2,9 @@
 
 ## 1. Identificação do Grupo
 
-| Nome do Empreendimento | Link do repositório |
-|---|---|
-| Acomoda UFLA | https://github.com/Ez1309/empreendedorismo |
+| Nome do Empreendimento | Link do repositório | Link do Sistema (Deploy) |
+|---|---|---|
+| Acomoda UFLA | https://github.com/Ez1309/empreendedorismo | https://ez1309.github.io/empreendedorismo/ |
 
 | Integrantes | Usuário no GitHub |
 |---|---|
@@ -14,6 +14,8 @@
 | Lucas Emanuel Neves de Sousa | [@lucasensousa](https://github.com/lucasensousa) |
 
 ---
+
+## 2. O Mínimo Produto Viável (MVP)
 
 ### 2.1. Arquitetura e Decisão de Engenharia (Pivô Técnico)
 
@@ -29,7 +31,7 @@ Para viabilizar o teste prático dessa proposta no curto prazo da disciplina, a 
 
 ### 2.2. Instruções de Execução (Local)
 
-O sistema está hospedado e pronto para uso público no GitHub Pages. Contudo, para reproduzir o ambiente de desenvolvimento localmente, as instruções são:
+O sistema está hospedado e pronto para uso público no GitHub Pages em **[https://ez1309.github.io/empreendedorismo/](https://ez1309.github.io/empreendedorismo/)**. Contudo, para reproduzir o ambiente de desenvolvimento localmente, as instruções são:
 
 #### Pré-requisitos
 - **Node.js** (v18.0.0+) e **npm**
