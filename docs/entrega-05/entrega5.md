@@ -1,3 +1,41 @@
+# Trabalho de Empreendedorismo - Entrega 5: Consolidação Final, Viabilidade e Formalização Simulada
+
+## 1. Identificação do Grupo e Links Oficiais
+
+| Nome do Empreendimento | Link do Repositório | Link do MVP (Deploy) |
+|---|---|---|
+| Acomoda UFLA | https://github.com/Ez1309/empreendedorismo | https://ez1309.github.io/empreendedorismo/ |
+
+| Integrantes | Usuário no GitHub | Papel Principal na Entrega 5 |
+|---|---|---|
+| Ezequiel Dominguez Santos | [@Ez1309](https://github.com/Ez1309) | Pente-fino, Viabilidade Técnica/Operacional, PI de Software, Licenças, Uso de IA e Consolidação LaTeX/PDF |
+| Lucas Emanuel Neves de Sousa | [@lucasensousa](https://github.com/lucasensousa) | Formalização Empresarial Simulada (LTDA, Societário, CNAEs, Abertura, Contrato Social e Acordo de Fundadores) |
+| Nicolas Matheus Lima Oliveira | [@nicolas-mtheus](https://github.com/nicolas-mtheus) | Pesquisa de Marca (INPI), Inventário de Dados/LGPD, Privacidade/Ética e Slides do Pitch |
+| Anthony Jose da Silva | [@AnthonyJSilva03](https://github.com/AnthonyJSilva03) | Evidências reais do MVP, Viabilidade Mercadológica/Financeira, Tributação, 1ª Operação Comercial, Go-to-Market, Métricas e Riscos |
+
+---
+
+## 2. Análise de Viabilidade
+
+### 2.2. Viabilidade Técnica (Tópico 22 do Relatório)
+
+A viabilidade técnica do **Acomoda UFLA** foi comprovada diretamente pela construção e publicação do MVP funcional em ambiente público. Para validar a proposta de valor sem desperdício de tempo com infraestrutura complexa, o grupo optou por uma arquitetura **SPA (*Single Page Application*) exclusivamente frontend em React 19, Vite 8 e Tailwind CSS**, operando sem backend dinâmico e consumindo um contrato de dados estruturado (`frontend/src/data/vagas_mock.json`).
+
+Os principais fatores que sustentam a viabilidade técnica são:
+- **Baixa complexidade e custo zero de infraestrutura:** A compilação estática (`npm run build`) gera o pacote otimizado em menos de 2 segundos e é publicada automaticamente no **GitHub Pages** via pipeline de CI/CD (`.github/workflows/deploy.yml`), garantindo disponibilidade imediata em dispositivos móveis e desktops.
+- **Adequação às competências da equipe:** Os quatro integrantes são estudantes de Sistemas de Informação com domínio de tecnologias web, versionamento em Git/GitHub e componentes modulares, o que permitiu desenvolver e integrar filtros, ordenação e interface em paralelo.
+- **Evolução incremental prevista:** Como a interface já consome os anúncios por meio de um contrato de dados bem definido e desacoplado (`useVagas.js`), uma eventual evolução para ambiente comercial exigiria apenas substituir a leitura do arquivo JSON por chamadas a uma API REST conectada a um banco de dados relacional (como previsto no planejamento técnico da Entrega 3), preservando a camada visual e a lógica de negócio já validadas.
+
+### 2.3. Viabilidade Operacional (Tópico 23 do Relatório)
+
+A viabilidade operacional avalia se a equipe consegue manter o serviço funcionando no dia a dia com os recursos e o tempo disponíveis. Considerando que os quatro fundadores conciliam o projeto com a graduação na UFLA, a operação do **Acomoda UFLA** foi desenhada para ser **enxuta e de baixa fricção**:
+
+- **Modelo *self-service* sem intermediação manual:** O sistema não atua como imobiliária nem intermedeia negociações, visitas ou pagamentos. O próprio estudante filtra as vagas e aciona diretamente o responsável pelo imóvel via WhatsApp (`wa.me`), eliminando a necessidade de equipe de atendimento em tempo integral.
+- **Divisão clara de papéis e carga horária compatível:** Conforme formalizado no Acordo de Fundadores (Apêndice B), cada sócio assume uma frente específica (Tecnologia/Produto, Operações/Societário, Design/Dados e Comercial/Financeiro), com dedicação estimada de 8 horas semanais na rotina normal.
+- **Alinhamento à sazonalidade acadêmica:** A demanda por moradia em Lavras concentra-se em dois picos principais por ano (início de cada semestre letivo e chamadas do SISU/PAS). Isso permite que a equipe concentre esforços de divulgação, moderação de anúncios e prospecção de comércios locais nesses períodos, mantendo rotinas leves de manutenção técnica e moderação assíncrona (via canal de denúncia) no restante do semestre.
+
+---
+
 ## 3. Formalização Empresarial Simulada
 
 > ⚠️ **AVISO:** toda a Seção 3 e os Apêndices A e B têm finalidade **exclusivamente acadêmica e simulada**. Nenhum documento foi protocolado na JUCEMG, na Receita Federal ou na Prefeitura de Lavras, e nenhum possui valor jurídico. Nomes de sócios aparecem apenas para identificar o grupo; CPFs, RGs e endereços são fictícios.
@@ -136,6 +174,74 @@ Fluxo pesquisado nos portais da **JUCEMG**, da **Redesim** (Gov.br) e da **Prefe
 - Prefeitura Municipal de Lavras: <https://www.lavras.mg.gov.br>
 
 ---
+
+## 4. Propriedade Intelectual, Tecnologia e LGPD
+
+### 4.2. Titularidade e Proteção do Software (Tópico 31 do Relatório)
+
+No ordenamento jurídico brasileiro, programas de computador são protegidos pela **Lei nº 9.609/1998 (Lei do Software)** e, subsidiariamente, pela **Lei nº 9.610/1998 (Lei de Direitos Autorais)**. A proteção nasce automaticamente com a criação do código-fonte e independe de registro prévio, vigorando por **50 anos** contados de 1º de janeiro do ano subsequente à publicação ou criação.
+
+Contudo, para garantir segurança jurídica, prova de anterioridade e facilitar futuras negociações comerciais ou captação de recursos, o plano prevê:
+- **Registro de Programa de Computador no INPI:** Realizado de forma eletrônica mediante geração de resumo digital criptográfico (**hash SHA-512**) do código-fonte e preenchimento de Declaração de Veracidade, sem necessidade de expor publicamente o código-fonte. A taxa oficial de referência do INPI para pessoa física ou microempresa é acessível (~R$ 185,00), com expedição rápida do certificado.
+- **Titularidade e Cessão Patrimonial (integração com o Apêndice B):** Atualmente, o software desenvolvido na disciplina encontra-se em **cotitularidade** dos quatro fundadores. Em conformidade com a **Cláusula 5 do Acordo de Fundadores Simulado (Apêndice B)**, todos os direitos patrimoniais sobre código-fonte, interfaces, documentação e bases de dados seriam cedidos de forma total, definitiva e irrevogável à **Acomoda UFLA LTDA** no ato de sua constituição, constando a pessoa jurídica como titular no registro junto ao INPI. Ficam preservados os direitos morais de autoria (inalienáveis) e o direito de citação em portfólio individual.
+- **Origem acadêmica:** Conforme registrado na Cláusula 5.5 do Apêndice B, o código foi desenvolvido por iniciativa própria da equipe, em equipamentos pessoais e sem utilização de infraestrutura restrita ou patentes da UFLA; em caso de futura exploração comercial, a política institucional de propriedade intelectual da universidade seria formalmente consultada antes do lançamento.
+
+### 4.3. Licenças e Dependências Tecnológicas (Tópico 32 do Relatório)
+
+O repositório do MVP adota a **Licença MIT** (`LICENSE`), compatível com o caráter acadêmico e aberto da disciplina. Adicionalmente, realizou-se auditoria das dependências diretas declaradas em `frontend/package.json` para verificar compatibilidade com uma eventual operação comercial da empresa:
+
+| Pacote / Biblioteca | Versão (`package.json`) | Finalidade no MVP | Licença | Uso Comercial Permitido? |
+|---|---|---|---|---|
+| `react` | `^19.3.1` | Biblioteca principal de interface (componentes/estado) | **MIT** | Sim (permissiva) |
+| `react-dom` | `^19.3.1` | Renderização da árvore React no navegador | **MIT** | Sim (permissiva) |
+| `lucide-react` | `^1.65.0` | Conjunto de ícones vetoriais da interface | **ISC** | Sim (permissiva, equivalente à MIT) |
+| `vite` | `^8.3.5` | Bundler e servidor de desenvolvimento | **MIT** | Sim (permissiva) |
+| `@vitejs/plugin-react` | `^6.1.2` | Integração oficial React + Vite | **MIT** | Sim (permissiva) |
+| `tailwindcss` | `^3.4.19` | Framework utilitário de estilização CSS | **MIT** | Sim (permissiva) |
+| `postcss` | `^8.5.32` | Processador de CSS utilizado no build | **MIT** | Sim (permissiva) |
+| `autoprefixer` | `^10.6.2` | Prefixos CSS automáticos para compatibilidade entre navegadores | **MIT** | Sim (permissiva) |
+
+**Conclusão da auditoria:** 100% das dependências diretas utilizam licenças **permissivas (MIT e ISC)**, que permitem uso comercial, modificação e distribuição sem exigir a abertura do código-fonte derivado (ausência de risco *copyleft* forte, como GPL), exigindo apenas a manutenção dos avisos de copyright nas distribuições. Em uma futura versão comercial fechada, o repositório privado substituiria a licença pública do código próprio por licença proprietária da empresa.
+
+---
+
+## 6. Governança, Ética, IA e Registro de Contribuições
+
+### 6.2. Uso de Inteligência Artificial (Tópico 41 do Relatório)
+
+Em conformidade com a Seção 23 da especificação da disciplina, a equipe declara de forma transparente o uso de ferramentas de Inteligência Artificial generativa como apoio técnico e redacional ao longo do projeto:
+
+| Critério | Detalhamento |
+|---|---|
+| **Ferramentas utilizadas** | Agentes de programação e assistentes baseados em LLMs (**Antigravity** e **Codex**). |
+| **Finalidade** | Acelerar a geração e refatoração de código frontend, apoiar a prototipação de layouts/temas, revisar a clareza e coerência da documentação e organizar a estruturação dos relatórios. |
+| **Atividades apoiadas** | Estruturação inicial do projeto Vite/React/Tailwind, criação de componentes visuais e ajustes de responsividade/contraste, geração de exemplos de dados mockados realistas de Lavras (`vagas_mock.json`), revisão ortográfica e estruturação de minutas simuladas. |
+| **Forma de revisão humana** | Todo código gerado foi revisado, testado localmente (`npm run dev` / `npm run build`), integrado via Pull Requests revisados no GitHub e validado no ambiente publicado do GitHub Pages. Todos os textos, citações legais, números de pesquisa e decisões de negócio foram verificados e ajustados manualmente pelos integrantes. |
+| **Limitações percebidas** | Tendência a sugerir soluções superdimensionadas para o escopo de um MVP, eventuais imprecisões em detalhes jurídicos ou locais (ex.: legislação atualizada ou particularidades de Lavras/MG) e necessidade constante de validação humana para manter coerência entre as entregas. |
+
+> **Declaração de integridade das evidências:** Ferramentas de IA **não foram utilizadas** para fabricar entrevistas, participantes, respostas de questionários, depoimentos ou resultados de testes. Todas as evidências empíricas e referências bibliográficas utilizadas no trabalho são provenientes de fontes verificáveis e interações reais.
+
+### 6.3. Registro das Contribuições dos Integrantes
+
+A rastreabilidade das entregas foi mantida via histórico de commits, branches e Pull Requests no GitHub (além do uso inicial do GitHub Projects nas primeiras etapas). A tabela abaixo consolida a participação efetiva de cada integrante ao longo de todo o semestre:
+
+| Integrante | Entrega 1 (Problema) | Entrega 2 (Validação) | Entrega 3 (Modelo & MVP) | Entrega 4 (MVP & Testes) | Entrega 5 (Consolidação) |
+|---|---|---|---|---|---|
+| **Ezequiel Dominguez Santos** (`@Ez1309`) | Estrutura inicial do repositório, evidências secundárias (`evidencias.md`), soluções atuais e plano da Etapa 2 (`c0a2f1c`, `568c9ff`, `58d1802`). | Estruturação do documento, validação das hipóteses, revisão do problema/personas e ajustes finais (`d933ed6`, `9be0083`, `f8bf6ec`). | Funcionalidades/MoSCoW, escopo do MVP, planejamento técnico e diagramas SVG do BMC/PBMC (`b868bc7`, `b011814`). | Infraestrutura frontend React/Vite/Tailwind, `vagas_mock.json`, layout base Light/Dark, CI/CD GitHub Actions, PRs #14–#17 e tópicos 1, 2.1 e 2.2 (`01d821a`–`005fa1b`, `2b9377c`). | Pente-fino (`README.md`, links de evidências, `entrega4.md`), Viabilidade Técnica/Operacional, PI de Software, Licenças, Uso de IA, Contribuições e consolidação do Relatório Final em LaTeX (PDF). |
+| **Lucas Emanuel Neves de Sousa** (`@lucasensousa`) | Identificação do grupo e consolidação dos tópicos 1 a 4 (`ab6b462`). | Visão geral, metodologia, perfil dos participantes e organização das evidências (`174c323`, `b5d02fc`). | Proposta de valor e visão do produto de software (`3ad4825`). | Motor de busca: filtros cruzados avançados e ordenação dinâmica (`useVagas.js`, `SearchSidebar.jsx`, PR #14) + documentação do mecanismo de busca (`22ecd95`, `01f2386`). | Dossiê de Formalização Empresarial Simulada (LTDA, quadro societário, CNAEs, fluxo de abertura em Lavras/MG), Contrato Social (Apêndice A) e Acordo de Fundadores (Apêndice B) (`45cd448`). |
+| **Nicolas Matheus Lima Oliveira** (`@nicolas-mtheus`) | Aprimoramento da descrição e contexto do problema (`47e246b`). | Análise de descobertas, comportamento atual e padrões da pesquisa (`6321fd6`). | Modelagem aprofundada dos 9 blocos do BMC e do PBMC (`828887c`). | UI/UX do MVP: contraste da tabela de custos, blocos de valor, `VagaCard`/`VagaModal`/`VagaDetalhes` + tópicos 2.3, 2.4 (screenshots oficiais) e 5 (`c1672c1`, `6115dee`). | Pesquisa de Marca no INPI, Inventário de Dados e LGPD, Privacidade/Acessibilidade/Ética, Política de Privacidade/Termos (Apêndice C) e Slides do Pitch. |
+| **Anthony Jose da Silva** (`@AnthonyJSilva03`) | Formulação e revisão das hipóteses iniciais (`a135f6c`). | Análise dos 5 concorrentes e justificativa da decisão do grupo (`f85f314`). | Wireframes iniciais (`wireframe-inicial.jpg`) e plano de desenvolvimento/validação (`79a5efb`, `9519790`). | Consolidação da metodologia de validação do MVP, resultados dos testes e decisões pós-validação (`5d34b1d`). | Evidências reais do Forms do MVP, Viabilidade Mercadológica (TAM/SAM/SOM) e Financeira, Simples Nacional/Cenários, Precificação B2B, 1ª Operação Comercial, Go-to-Market, Métricas e Riscos. |
+
+### 6.4. Registro Formal dos Pivôs do Projeto (Seção 10 da Especificação)
+
+| Etapa do Pivô | 1º Pivô — Modelo de Receita (Entrega 2 → 3) | 2º Pivô — Arquitetura Técnica do MVP (Entrega 3 → 4) |
+|---|---|---|
+| **1. Hipótese original** | Estudantes que ofertam vagas/repasse pagariam uma pequena taxa (R$ 5–10) para destacar anúncios e reduzir vacância. | O MVP seria construído com backend em Java/Spring Boot + PostgreSQL (Render/Supabase) consumido via Axios pelo React. |
+| **2. Evidências coletadas** | Questionário da Entrega 2 (13 respostas): apenas ~31% ofertaram vagas e metade preencheu o quarto em menos de 1 semana gratuitamente via WhatsApp/indicações. | Cronograma curto até a Entrega 4 (2 semanas), escopo MoSCoW já prevendo dados mockados e risco de *cold start* em servidores gratuitos. |
+| **3. Resultado observado** | Hipótese de cobrança estudante-para-estudante mostrou-se inconclusiva nesta amostra. | Construir backend e banco em nuvem apenas para servir dados estáticos consumiria tempo sem agregar valor ao teste da hipótese central. |
+| **4. Aprendizado** | Cobrar estudantes criaria atrito na adoção inicial e prejudicaria o efeito de rede em um mercado local. | Para validar transparência financeira e *fit* cultural, um frontend rápido com dados estruturados em JSON entrega exatamente a mesma experiência ao testador. |
+| **5. Decisão tomada** | Pivotar o modelo de receita para **100% gratuito para estudantes**, sustentado por **publicidade B2B hiperlocal** de comércios do entorno da UFLA. | Pivotar a arquitetura do MVP para **SPA estática em React + Vite + Tailwind + `vagas_mock.json`** publicada no **GitHub Pages** via CI/CD. |
+| **6. Alteração realizada** | Reestruturação completa dos blocos de Segmentos de Clientes e Fontes de Receita no BMC (Entrega 3) e precificação B2B na Entrega 5. | Eliminação do backend na Entrega 4, criação do contrato `vagas_mock.json` (10 imóveis de Lavras) e deploy automatizado com custo zero. |
 
 ---
 
