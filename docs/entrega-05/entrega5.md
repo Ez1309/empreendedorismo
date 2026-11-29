@@ -177,6 +177,59 @@ Fluxo pesquisado nos portais da **JUCEMG**, da **Redesim** (Gov.br) e da **Prefe
 
 ## 4. Propriedade Intelectual, Tecnologia e LGPD
 
+### 4.1. Marca e Propriedade Intelectual (Tópico 30 do Relatório)
+
+#### Metodologia e escopo da pesquisa de anterioridade no INPI
+
+Para avaliar a registrabilidade e os riscos de colisão do sinal distintivo **Acomoda UFLA**, realizou-se pesquisa oficial de anterioridade na base de Marcas do **Instituto Nacional da Propriedade Industrial (INPI)** (`https://busca.inpi.gov.br/pePI/`) em **29/11/2026** (entre 10h36 e 10h39, base atualizada até **24/11/2026**).
+
+Em coerência com os CNAEs selecionados na Seção 3.3, a busca contemplou o nome exato, o radical **`ACOMODA`** nas três classes da **Classificação Internacional de Nice (NCL)** aplicáveis ao modelo de negócio e a sigla **`UFLA`** isoladamente:
+
+- **NCL 35:** Publicidade, gestão de negócios, marketing direto e administração de espaços publicitários em portal na internet (alinhada aos CNAEs `6319-4/00`, `7319-0/03` e `7319-0/99`).
+- **NCL 36:** Negócios imobiliários (pesquisada preventivamente por afinidade mercadológica e risco de associação pelo consumidor, embora a plataforma não realize corretagem).
+- **NCL 42:** Serviços tecnológicos, desenvolvimento e licenciamento de software / SaaS (alinhada ao CNAE `6203-1/00`).
+
+#### Resultados consolidados das buscas no INPI
+
+| Consulta / Termo | Modo & Classe | Total | Processos Encontrados e Situação | Análise de Colisão |
+|---|---|---:|---|---|
+| **`Acomoda UFLA`** | Exata, todas as classes | **0** | Nenhum processo encontrado na base do INPI. | Inexiste pedido ou registro idêntico para o conjunto completo `"Acomoda UFLA"`. |
+| **`ACOMODA`** | Radical, **NCL 35** | **5** | • `922645841` — *GABI MÔNACO MODA E ACESSÓRIOS* (Registro em vigor)<br>• `932064310` — *DARA DRACO MODA MASCULINA* (Aguardando exame de mérito)<br>• `943254019` — *TEMPO ACOMODAÇÕES* (`TEMPO GESTAO IMOBILIARIA LTDA`, Aguardando exame de mérito)<br>• `943743516` — *MARIA ROSA & CO. MODA E ACESSÓRIOS* (Aguardando exame de mérito)<br>• `943862426` — *ESPACO MODA FITNESS* (Aguardando exame de mérito) | 4 resultados referem-se a vestuário/moda (substring `"MODA"`), sem afinidade mercadológica. Apenas `943254019` (*TEMPO ACOMODAÇÕES*) atua no segmento de imóveis/acomodação e está em exame de mérito com radical comum (`ACOMODA`). |
+| **`ACOMODA`** | Radical, **NCL 36** | **4** | • `924663316` — *BoraLar ACOMODAÇÕES PARA ENCANTAR* (Pedido definitivamente arquivado)<br>• `925330930` — *VK ACOMODAÇÕES* (Pedido definitivamente arquivado)<br>• `937472123` — *ACOMODA* (`ZULEIDE SOTERO`, Pedido indeferido)<br>• `943232066` — *TEMPO ACOMODAÇÕES* (`TEMPO GESTAO IMOBILIARIA LTDA`, Aguardando exame de mérito) | Pedidos anteriores arquivados ou indeferido (`ACOMODA` isolado foi indeferido). Permanece em exame o pedido `943232066` (*TEMPO ACOMODAÇÕES*), recomendando diferenciação por elemento nominativo forte e apresentação mista. |
+| **`ACOMODA`** | Radical, **NCL 42** | **1** | • `944299636` — *MADINGGE Armazenamento que acomoda você.* (`L E SOUSA ARRUDA`, Aguardando exame de mérito) | Ramo distinto (armazenamento/logística; `"acomoda"` aparece em slogan secundário). Baixo risco de colisão em software de moradia estudantil. |
+| **`UFLA`** | Exata, todas as classes | **2** | • `818833564` — **`UFLA`** (Nominativa, Classe `41 : 10`, Titular: `UNIVERSIDADE FEDERAL DE LAVRAS`, **Registro de marca em vigor**, prioridade `31/08/1995`)<br>• `827769067` — **`UFLA`** (Mista, `NCL(8) 41`, Titular: `UNIVERSIDADE FEDERAL DE LAVRAS`, Arquivado) | **Impedimento legal direto** para registro por terceiros sem autorização da universidade (ver análise jurídica abaixo). |
+
+#### Evidências visuais das pesquisas no INPI
+
+![Busca exata Acomoda UFLA no INPI](../../evidencias/imagens/pesquisa-inpi/inpi-acomoda-ufla.png)
+*Figura 1 (INPI): Pesquisa exata por "Acomoda UFLA" sem filtro de classe (29/11/2026 às 10:36:00) — zero registros encontrados.*
+
+![Busca radical ACOMODA na classe NCL 35](../../evidencias/imagens/pesquisa-inpi/inpi-acomoda-ncl-35.png)
+*Figura 2 (INPI): Pesquisa pelo radical "ACOMODA" na classe NCL 35 (29/11/2026 às 10:36:31) — 5 processos encontrados.*
+
+![Busca radical ACOMODA na classe NCL 36](../../evidencias/imagens/pesquisa-inpi/inpi-acomoda-ncl-36.png)
+*Figura 3 (INPI): Pesquisa pelo radical "ACOMODA" na classe NCL 36 (29/11/2026 às 10:37:01) — 4 processos encontrados.*
+
+![Busca radical ACOMODA na classe NCL 42](../../evidencias/imagens/pesquisa-inpi/inpi-acomoda-ncl-42.png)
+*Figura 4 (INPI): Pesquisa pelo radical "ACOMODA" na classe NCL 42 (29/11/2026 às 10:37:44) — 1 processo encontrado.*
+
+![Busca exata pela sigla UFLA no INPI](../../evidencias/imagens/pesquisa-inpi/inpi-sigla-ufla.png)
+*Figura 5 (INPI): Pesquisa exata pela marca "UFLA" (29/11/2026 às 10:39:08) — registro nominativo nº `818833564` em vigor em nome da Universidade Federal de Lavras.*
+
+#### Análise jurídica sobre o uso da sigla "UFLA"
+
+Embora a expressão composta `"Acomoda UFLA"` não possua registro prévio no INPI, a adoção comercial da sigla **"UFLA"** por uma empresa privada enfrenta restrições expressas na **Lei da Propriedade Industrial (Lei nº 9.279/1996 — LPI)**:
+
+1. **Vedação legal a siglas de entidades públicas (art. 124, IV, da LPI):** Não são registráveis como marca *"designação ou sigla de entidade ou órgão público, quando não requerido o registro pela própria entidade ou órgão público"*. Por ser uma autarquia federal de ensino superior, somente a Universidade Federal de Lavras possui legitimidade para requerer o registro de sua sigla oficial, salvo consentimento formal expresso da instituição.
+2. **Proteção à marca já registrada e risco de falsa associação (art. 124, XIX e XXIII, da LPI):** Conforme comprovado na Figura 5, a UFLA detém o registro nominativo em vigor nº **`818833564`**. Ainda que a atividade principal da plataforma (classes NCL 35 e 42) difira do ensino superior (classe 41), o uso da sigla `"UFLA"` no nome comercial pode induzir estudantes calouros e famílias a acreditar que o portal é um serviço oficial ou chancelado pela universidade.
+3. **Diretriz adotada pelo grupo (mitigação acadêmica vs. operação comercial):**
+   - **No escopo acadêmico atual:** mantém-se o nome *Acomoda UFLA* por tratar-se de projeto da disciplina de Empreendedorismo em Sistemas de Informação, acompanhado de aviso expresso nos Termos de Uso (Apêndice C) e na interface de que **não há vínculo administrativo ou chancela oficial da universidade**.
+   - **Em eventual operação comercial real:** antes do depósito no INPI ou abertura definitiva na JUCEMG (Seção 3.4), a sociedade deverá optar entre **(a)** solicitar autorização institucional formal junto ao Núcleo de Inovação Tecnológica da universidade (**Nintec/UFLA**), ou **(b)** adotar marca comercial alternativa desvinculada da sigla pública — como ***Acomoda Campus***, ***Acomoda Rep*** ou ***Acomoda Lavras*** — combinada a apresentação mista (nome + logotipo próprio) nas classes **NCL 35** e **NCL 42**, garantindo registrabilidade plena e viabilizando futura expansão para outras cidades universitárias.
+
+#### Fluxo previsto para registro de marca no INPI
+
+Caso a marca definitiva avance para registro, o procedimento eletrônico via portal **e-Marcas** (login Gov.br) segue as etapas: (1) recolhimento da GRU inicial com redução de taxa aplicável a **Microempresa (ME)**; (2) protocolo do pedido por classe (NCL 35 e NCL 42); (3) exame formal e publicação na **Revista da Propriedade Industrial (RPI)**, abrindo prazo de **60 dias** para oposição de terceiros; (4) exame de mérito substantivo; e (5) deferimento, pagamento da taxa de concessão (primeiro decênio) e emissão do certificado, com vigência de **10 anos** prorrogáveis sucessivamente (art. 133 da LPI).
+
 ### 4.2. Titularidade e Proteção do Software (Tópico 31 do Relatório)
 
 No ordenamento jurídico brasileiro, programas de computador são protegidos pela **Lei nº 9.609/1998 (Lei do Software)** e, subsidiariamente, pela **Lei nº 9.610/1998 (Lei de Direitos Autorais)**. A proteção nasce automaticamente com a criação do código-fonte e independe de registro prévio, vigorando por **50 anos** contados de 1º de janeiro do ano subsequente à publicação ou criação.
@@ -203,9 +256,103 @@ O repositório do MVP adota a **Licença MIT** (`LICENSE`), compatível com o ca
 
 **Conclusão da auditoria:** 100% das dependências diretas utilizam licenças **permissivas (MIT e ISC)**, que permitem uso comercial, modificação e distribuição sem exigir a abertura do código-fonte derivado (ausência de risco *copyleft* forte, como GPL), exigindo apenas a manutenção dos avisos de copyright nas distribuições. Em uma futura versão comercial fechada, o repositório privado substituiria a licença pública do código próprio por licença proprietária da empresa.
 
+### 4.4. Inventário de Dados e Análise Inicial de LGPD (Tópico 33 do Relatório)
+
+A adequação do **Acomoda UFLA** à **Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)** foi estruturada desde a concepção da plataforma, distinguindo rigorosamente o comportamento técnico real do MVP em produção no GitHub Pages e o tratamento previsto para a futura operação comercial (com banco de dados PostgreSQL/Supabase e autenticação institucional `@ufla.br`).
+
+#### Inventário de dados: MVP atual vs. versão comercial futura
+
+| Categoria / Fluxo | MVP Atual (Produção Estática) | Versão Comercial Futura (Supabase + Auth `@ufla.br`) | Finalidade | Retenção / Descarte |
+|---|---|---|---|---|
+| **Visitantes e estudantes buscadores** | **Nenhum dado pessoal coletado.** Não há cadastro, login, formulários de envio ao servidor, cookies de rastreamento ou ferramentas de analytics. | Nome completo, e-mail institucional `@ufla.br`, preferências de busca salvas e lista de favoritos. | Autenticação comunitária (redução de perfis falsos/golpes) e personalização da busca de moradia. | Durante a conta ativa; exclusão ou anonimização mediante solicitação ou inatividade prolongada após vínculo acadêmico. |
+| **Preferências locais de interface (`localStorage`)** | Apenas duas chaves técnicas armazenadas no navegador do usuário (`ThemeContext.jsx`): `acomoda_dark_mode` (booleano claro/escuro) e `acomoda_view_mode` (`grid`/`list`). | Mantido localmente ou sincronizado nas preferências da conta autenticada. | Preservar tema visual e modo de exibição escolhidos pelo estudante entre sessões. | Permanece apenas no dispositivo local até limpeza do navegador pelo usuário. |
+| **Ofertantes de vagas (repúblicas e proprietários)** | **Apenas dados fictícios/simulados** em `frontend/src/data/vagas_mock.json` (10 imóveis de exemplo, nomes e telefones de WhatsApp ilustrativos). | Nome do responsável, e-mail de contato, número de WhatsApp (`wa.me`), endereço, fotos e despesas detalhadas do imóvel. | Publicação padronizada dos anúncios de moradia, contato direto pelos interessados e moderação de qualidade. | Enquanto o anúncio estiver ativo; remoção imediata ao encerramento da vaga ou solicitação do titular. |
+| **Anunciantes B2B hiperlocais** | **Não implementado no MVP** (monetização modelada na Seção 5). | Razão social, CNPJ, nome/e-mail/telefone do representante comercial e dados fiscais para emissão de NFS-e. | Execução do contrato de publicidade local, faturamento (Pix/boleto) e cumprimento de obrigações fiscais em Lavras/MG. | Vigência contratual + prazo legal fiscal/tributário (mínimo de 5 anos para documentos fiscais). |
+| **Logs de acesso e segurança** | Não há backend próprio; apenas logs técnicos de infraestrutura HTTP tratados diretamente pela plataforma GitHub Pages sob a política da GitHub/Microsoft. | Registro de endereço IP, data e hora de acesso e eventos de autenticação (Supabase/servidor de aplicação). | Segurança da informação, prevenção a fraudes/abusos e cumprimento do **art. 15 do Marco Civil da Internet** (Lei nº 12.965/2014). | Mínimo legal de **6 meses** para registros de acesso a aplicações de internet, sob sigilo e guarda segura. |
+| **Denúncias e moderação** | Canal externo previsto apenas de forma documental na fase acadêmica. | Identificação do denunciante autenticado, ID do anúncio reportado, motivo e evidências enviadas. | Prevenção a anúncios falsos, fraudes de falsa caução e remoção de conteúdo irregular. | Até conclusão da análise e eventual prazo prescricional de defesa/auditoria. |
+| **Redirecionamento externo via WhatsApp (`wa.me`)** | Botão monta URL `https://wa.me/{numero}?text=...` (`formatters.js`). Nenhum dado da conversa transita pelo Acomoda UFLA. | Mesmo fluxo *self-service*: o contato ocorre fora dos servidores da plataforma. | Permitir comunicação direta e sem intermediação entre estudante e responsável pelo imóvel. | Não aplicável (tratamento integralmente externo no aplicativo WhatsApp/Meta). |
+
+> **Ausência de coleta de dados pessoais sensíveis (art. 5º, II, da LGPD):** A plataforma **não coleta, armazena ou trata dados sobre origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, dados genéticos, biométricos ou referentes à saúde ou à vida sexual**. O campo `generoMoradia` presente em `vagas_mock.json` (`feminina`, `masculina` ou `mista`) descreve exclusivamente uma característica objetiva da oferta de alojamento compartilhado (como repúblicas femininas ou masculinas), e não um dado pessoal sensível coletado dos visitantes.
+
+#### Bases legais aplicáveis (art. 7º da Lei nº 13.709/2018)
+
+Como o MVP estático não coleta dados pessoais diretamente, a análise de bases legais concentra-se na operação comercial planejada (mantendo coerência com a Política de Privacidade do Apêndice C):
+
+1. **Execução de contrato ou de procedimentos preliminares (art. 7º, V):** base principal para o cadastro de estudantes, publicação de anúncios por ofertantes e contratação de espaços publicitários por comércios B2B locais, pois o tratamento é estritamente necessário para viabilizar o serviço solicitado pelo usuário.
+2. **Cumprimento de obrigação legal ou regulatória pelo controlador (art. 7º, II):** aplicável à guarda de registros de acesso por 6 meses (art. 15 da Lei nº 12.965/2014 — Marco Civil da Internet) e à emissão/arquivamento de documentos fiscais e NFS-e perante a Prefeitura de Lavras e a Receita Federal.
+3. **Legítimo interesse do controlador (art. 7º, IX):** aplicável à moderação antifraude, segurança da plataforma e métricas agregadas anônimas de desempenho, mediante avaliação prévia de balanceamento (LIA — *Legitimate Interest Assessment*) para assegurar que não haja violação às liberdades e garantias fundamentais dos estudantes.
+4. **Consentimento do titular (art. 7º, I):** exigido sempre que houver comunicações promocionais opcionais, envio de alertas de novas vagas por e-mail ou eventual uso futuro de cookies não essenciais, sendo livre, informado, inequívoco e revogável a qualquer momento.
+
+#### Papéis de governança: Controlador, Operadores e Encarregado (DPO)
+
+- **Controlador (art. 5º, VI):** Na simulação empresarial, a **Acomoda UFLA LTDA** atua como controladora, tomando as decisões referentes às finalidades e aos meios de tratamento dos dados pessoais coletados na plataforma.
+- **Operadores (art. 5º, VII):**
+  - *No MVP atual:* a infraestrutura de hospedagem estática do **GitHub Pages** (GitHub, Inc.) processa requisições HTTP estáticas sem acesso a dados cadastrais de usuários finais.
+  - *Na versão comercial futura:* fornecedores de nuvem e banco de dados (ex.: **Supabase / AWS**), serviço de envio de e-mails transacionais e gateway de pagamento/emissão fiscal atuarão como operadores vinculados por **Acordo de Processamento de Dados (DPA)**, observando as salvaguardas de transferência internacional previstas no **art. 33 da LGPD** quando servidores estiverem fora do Brasil.
+  - *Controlador independente:* ao clicar em **"Chamar no WhatsApp"**, o usuário é redirecionado para serviço externo da **Meta Platforms (WhatsApp)**, que passa a atuar como controladora independente sob seus próprios termos e política de privacidade.
+- **Encarregado pelo Tratamento de Dados Pessoais / DPO (art. 41):** Em conformidade com a **Resolução CD/ANPD nº 2/2022** (que aprova o regulamento de aplicação da LGPD para agentes de tratamento de pequeno porte, incluindo microempresas e startups), há flexibilização quanto à obrigatoriedade de indicação formal de DPO, permanecendo obrigatória a disponibilização de um **canal de comunicação direto com o titular**. Como boa prática de governança, o grupo designa internamente o sócio **Nicolas Matheus Lima Oliveira** (área de Dados, Privacidade e Design/UX, conforme o Apêndice B) como ponto focal simulado de privacidade, por meio do canal `privacidade@acomodaufla.com.br`.
+
+#### Direitos dos titulares, segurança e incidentes (arts. 18, 19, 46 e 48)
+
+- **Direitos garantidos (art. 18):** confirmação da existência de tratamento; acesso aos dados; correção de dados incompletos, inexatos ou desatualizados; anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade; portabilidade (quando aplicável); eliminação dos dados tratados com consentimento; informação sobre compartilhamento com terceiros; informação sobre a possibilidade de não fornecer consentimento; e revogação do consentimento.
+- **Prazos de resposta (art. 19):** fornecimento de confirmação ou acesso em formato simplificado de forma **imediata**, ou por meio de declaração clara e completa no prazo de até **15 (quinze) dias** contados do requerimento do titular.
+- **Segurança e prevenção (art. 46) e incidentes (art. 48 / Resolução CD/ANPD nº 15/2024):** adoção de controle de acesso por menor privilégio, criptografia em trânsito (HTTPS/TLS) e em repouso na fase comercial, registro de incidentes e comunicação à ANPD e aos titulares em prazo razoável caso ocorra incidente de segurança com risco ou dano relevante (observando o prazo em dobro aplicável a agentes de pequeno porte pela regulamentação da ANPD).
+
 ---
 
 ## 6. Governança, Ética, IA e Registro de Contribuições
+
+### 6.1. Privacidade, Segurança, Acessibilidade e Ética (Tópico 40 do Relatório)
+
+#### Segurança da informação e proteção em trânsito (HTTPS)
+
+Mesmo operando como aplicação estática no MVP, o **Acomoda UFLA** incorpora práticas concretas de segurança verificáveis no código-fonte e na publicação:
+
+- **HTTPS/TLS obrigatório:** A aplicação é servida exclusivamente por **HTTPS** no GitHub Pages (`https://ez1309.github.io/empreendedorismo/`). Todas as referências externas no código — fontes tipográficas (`https://fonts.googleapis.com`, `https://fonts.gstatic.com`), imagens ilustrativas (`https://images.unsplash.com`) e links de contato (`https://wa.me/`) — utilizam HTTPS, evitando alertas de conteúdo misto (*mixed content*) e protegendo a integridade do tráfego.
+- **Prevenção contra *reverse tabnabbing* e injeção em links:** Os links externos abertos em nova aba (`target="_blank"`) nos componentes `VagaCard.jsx`, `VagaModal.jsx` e `VagaDetalhes.jsx` declaram explicitamente `rel="noopener noreferrer"` (ou `rel="noreferrer"`), impedindo acesso à propriedade `window.opener`. Na montagem da URL do WhatsApp (`frontend/src/utils/formatters.js`), o número passa por sanitização numérica (`replace(/\D/g, '')`) e o texto pré-preenchido é codificado com `encodeURIComponent()`.
+- **Proteção contra XSS e ausência de superfície de ataque no MVP:** Por ser uma SPA sem backend dinâmico e renderizada via React 19 (que realiza escape automático em interpolações JSX sem uso de `dangerouslySetInnerHTML`), não há banco de dados exposto nem armazenamento de credenciais no cliente.
+- **Controles previstos para a versão comercial:** Na migração para Supabase/PostgreSQL (Tópico 22), serão adotados autenticação institucional com verificação de e-mail `@ufla.br`, políticas de *Row Level Security* (RLS) no PostgreSQL, cabeçalhos HTTP de segurança (`Content-Security-Policy`, `Strict-Transport-Security`, `X-Content-Type-Options`) e limitação de taxa (*rate limiting*) nas rotas de criação de anúncios e denúncias.
+
+#### *Privacy by Design* e *Privacy by Default*
+
+Os princípios do art. 46, § 2º, da LGPD norteiam a experiência desde o desenho inicial:
+
+- **Navegação sem fricção e sem coleta:** O estudante explora o catálogo completo, aplica filtros cruzados e compara imóveis sem criar conta, sem fornecer telefone/e-mail e sem aceitar rastreadores.
+- **Zero cookies de rastreamento ou publicidade:** A aplicação não instala cookies analíticos ou de terceiros. O `localStorage` restringe-se estritamente às preferências funcionais `acomoda_dark_mode` e `acomoda_view_mode` (`ThemeContext.jsx`).
+- **Contato por iniciativa ativa (*opt-in*):** A interação com o ofertante só ocorre quando o próprio estudante decide clicar em **"Chamar no WhatsApp"**, mantendo seu número oculto na plataforma até essa ação voluntária.
+
+#### Acessibilidade e auditoria de contraste WCAG 2.1 (Light e Dark Mode)
+
+A paleta oficial do MVP (`frontend/src/context/ThemeContext.jsx`) foi concebida para oferecer leitura confortável tanto durante o dia (**Modo Claro — identidade UFLA**) quanto em sessões noturnas (**Modo Escuro — Space Indigo & Verde Pastel Aveludado**, eliminando tons neon fatigantes). Uma verificação matemática das razões de contraste conforme a fórmula de luminância relativa das diretrizes **WCAG 2.1** confirma os seguintes índices reais:
+
+| Modo | Combinação de Cores (Elemento / Fundo) | Hexadecimal | Razão de Contraste | Nível WCAG 2.1 |
+|---|---|---|---:|---|
+| **Light** | Texto principal sobre fundo da página (`bg`) | `#19261E` em `#FAFAFF` | **15,09:1** | **AAA** (≥ 7,0:1) |
+| **Light** | Texto principal sobre cards (`cardBg`) | `#19261E` em `#FFFFFF` | **15,70:1** | **AAA** (≥ 7,0:1) |
+| **Light** | Subtexto sobre cards (`subtext`) | `#4D6154` em `#FFFFFF` | **6,66:1** | **AA** (≥ 4,5:1) |
+| **Light** | Texto branco sobre Verde UFLA (`heroBg` / `primary`) | `#FFFFFF` em `#006B3E` | **6,62:1** | **AA** (≥ 4,5:1) |
+| **Light** | Subtexto do banner sobre Verde UFLA (`heroSubtext`) | `#D1EAD9` em `#006B3E` | **5,20:1** | **AA** (≥ 4,5:1) |
+| **Light** | Texto de badge secundário (`secondaryText` / `secondaryBg`) | `#006B3E` em `#E8F5E9` | **5,88:1** | **AA** (≥ 4,5:1) |
+| **Light** | Texto de destaque (`accentText` / `accentBg`) | `#3B5905` em `#F1F8E3` | **7,37:1** | **AAA** (≥ 7,0:1) |
+| **Dark** | Texto principal sobre fundo noturno (`bg`) | `#FAFAFF` em `#171825` | **16,91:1** | **AAA** (≥ 7,0:1) |
+| **Dark** | Texto principal sobre cards (`cardBg`) | `#FAFAFF` em `#23253A` | **14,45:1** | **AAA** (≥ 7,0:1) |
+| **Dark** | Subtexto sobre cards (`subtext`) | `#9AA0B8` em `#23253A` | **5,79:1** | **AA** (≥ 4,5:1) |
+| **Dark** | Subtexto do banner sobre Space Indigo (`heroSubtext`) | `#A7B6C8` em `#1F2136` | **7,65:1** | **AAA** (≥ 7,0:1) |
+| **Dark** | Texto escuro sobre botão primário (`primaryText` / `primary`) | `#151722` em `#78C295` | **8,45:1** | **AAA** (≥ 7,0:1) |
+| **Dark** | Texto de badge escuro (`secondaryText` / `secondaryBg`) | `#A3D9B5` em `#22322A` | **8,44:1** | **AAA** (≥ 7,0:1) |
+| **Dark** | Texto branco sobre botão WhatsApp (`whatsappText` / `whatsappBtn`) | `#FFFFFF` em `#4A9C6D` | **3,35:1** | **AA Large** (≥ 3,0:1; ponto de melhoria) |
+
+**Boas práticas já implementadas e melhorias mapeadas:**
+- **Já implementado:** Atributos `alt` descritivos nas imagens dos imóveis (`VagaCard.jsx`, `VagaModal.jsx`, `VagaDetalhes.jsx`), `aria-label="Alternar tema claro e escuro"` no botão de alternância de tema (`Header.jsx`), suporte a tipografia legível (`Inter`) e layout responsivo para dispositivos móveis.
+- **Melhorias mapeadas para a próxima iteração:** Ajuste do botão de WhatsApp no Dark Mode (escurecendo o fundo para `#2E7D52` ou adotando texto `#151722` sobre `#4A9C6D`, elevando o contraste de **3,35:1** para acima de **4,5:1** em texto normal), implementação de *focus trap* e fechamento via tecla `Esc` no `VagaModal.jsx`, regiões `aria-live` para anunciar dinamicamente a contagem de vagas filtradas a leitores de tela e adição de *skip link* ("Ir para o conteúdo principal").
+
+#### Ética nas pesquisas acadêmicas e integridade do projeto
+
+Toda a investigação empírica conduzida nas Entregas 1, 2 e 4 seguiu compromissos éticos explícitos:
+
+- **Consentimento livre e anonimato:** Os questionários via Google Forms (13 participantes na validação do problema — Entrega 2; e testes dirigidos do MVP — Entrega 4) informaram previamente a finalidade estritamente acadêmica da pesquisa, com participação voluntária e divulgação exclusivamente anônima e agregada, sem exposição pública de dados de contato dos respondentes.
+- **Proteção de terceiros no protótipo:** Os 10 anúncios em `frontend/src/data/vagas_mock.json` usam nomes, telefones e endereços ilustrativos/simulados, evitando expor dados pessoais ou imóveis reais de moradores de Lavras sem autorização.
+- **Transparência institucional e integridade científica:** O projeto declara de forma clara não possuir vínculo oficial ou chancela da administração da Universidade Federal de Lavras (UFLA) e, conforme detalhado na Seção 6.2, nenhuma entrevista, resposta ou evidência empírica foi fabricada por Inteligência Artificial.
 
 ### 6.2. Uso de Inteligência Artificial (Tópico 41 do Relatório)
 
@@ -453,3 +600,81 @@ Lavras/MG, 01 de dezembro de 2026.
 | Nicolas Matheus Lima Oliveira | _______________________ |
 | Anthony Jose da Silva | _______________________ |
 | **Acomoda UFLA LTDA** (interveniente anuente) | _______________________ |
+
+---
+
+### Apêndice C — Política de Privacidade e Termos de Uso Simulados
+
+> ⚠️ **DOCUMENTO ACADÊMICO SIMULADO — SEM VALOR JURÍDICO.** Texto elaborado para fins exclusivamente didáticos na disciplina de Empreendedorismo em Sistemas de Informação (UFLA, 2026/2), em consonância com a Lei nº 13.709/2018 (LGPD), a Lei nº 12.965/2014 (Marco Civil da Internet) e o Código de Defesa do Consumidor (Lei nº 8.078/1990).
+
+---
+
+#### PARTE I — POLÍTICA DE PRIVACIDADE SIMULADA (ACOMODA UFLA)
+
+**1. Identificação da Controladora e Canal de Privacidade**
+A plataforma digital **Acomoda UFLA**, operada na simulação empresarial pela sociedade **ACOMODA UFLA LTDA** (sede simulada em Lavras/MG), compromete-se com a transparência e a proteção dos dados pessoais tratados em suas atividades, nos termos da Lei nº 13.709/2018 (LGPD).
+Para o exercício de direitos ou esclarecimentos sobre esta Política, o titular pode contatar o canal de atendimento ao titular / ponto focal de privacidade (Resolução CD/ANPD nº 2/2022) pelo endereço eletrônico simulado **`privacidade@acomodaufla.com.br`**.
+
+**2. Escopo e Diferença entre o MVP Acadêmico e a Versão Comercial**
+- **2.1. MVP Acadêmico atual (`https://ez1309.github.io/empreendedorismo/`):** Opera exclusivamente como aplicação web estática no GitHub Pages, com anúncios simulados (`vagas_mock.json`), sem cadastro de usuários, sem banco de dados, sem cookies de rastreamento ou publicidade comportamental. Apenas as preferências locais de interface (`acomoda_dark_mode` e `acomoda_view_mode`) são gravadas no `localStorage` do navegador do visitante.
+- **2.2. Versão Comercial Futura:** Caso a plataforma seja lançada comercialmente, aplicar-se-ão integralmente as disposições das cláusulas 3 a 9 a seguir.
+
+**3. Dados Pessoais Coletados (Versão Comercial) e Finalidades**
+- **3.1. Estudantes buscadores:** nome e e-mail institucional (`@ufla.br`) para autenticação comunitária e prevenção a perfis falsos; filtros salvos e vagas favoritadas para conveniência de uso.
+- **3.2. Ofertantes de moradia (repúblicas e proprietários):** nome do responsável, e-mail de contato, número de telefone/WhatsApp, endereço, valores de aluguel/despesas, regras de convivência e fotografias do imóvel para publicação e exibição dos anúncios.
+- **3.3. Anunciantes B2B locais:** razão social, CNPJ, dados de contato do representante comercial e informações fiscais necessárias ao faturamento e à emissão da Nota Fiscal de Serviços Eletrônica (NFS-e) em Lavras/MG.
+- **3.4. Registros de acesso e segurança:** endereço IP, data e hora de acesso às aplicações, mantidos para segurança, prevenção a fraudes e cumprimento do art. 15 do Marco Civil da Internet.
+- **3.5. Ausência de coleta de dados sensíveis:** O Acomoda UFLA não solicita nem coleta dados pessoais sensíveis (art. 5º, II, da LGPD). Informações como perfil de gênero da vaga (`feminina`, `masculina` ou `mista`) referem-se exclusivamente às regras da moradia anunciada.
+
+**4. Bases Legais para o Tratamento (art. 7º da LGPD)**
+Os tratamentos descritos fundamentam-se em: (a) **execução de contrato ou de procedimentos preliminares** (art. 7º, V), para viabilizar contas, anúncios e contratos B2B; (b) **cumprimento de obrigação legal ou regulatória** (art. 7º, II), para guarda de logs de acesso e obrigações fiscais; (c) **legítimo interesse** (art. 7º, IX), para moderação antifraude e métricas agregadas anônimas; e (d) **consentimento do titular** (art. 7º, I), quando houver comunicações opcionais ou alertas solicitados pelo usuário.
+
+**5. Armazenamento Local, Cookies e Redirecionamento Externo**
+- **5.1.** A plataforma evita cookies não essenciais. Caso sejam adotados em versão futura para analytics ou preferências, serão informados e submetidos a controle de consentimento.
+- **5.2.** Ao clicar em **"Chamar no WhatsApp"**, o usuário é redirecionado para ambiente externo operado pela Meta Platforms (`wa.me`). O Acomoda UFLA não tem acesso ao conteúdo das mensagens trocadas no WhatsApp, aplicando-se a política de privacidade daquele serviço.
+
+**6. Compartilhamento com Operadores e Transferência Internacional**
+Os dados não são vendidos a terceiros. Poderão ser processados por operadores estritamente necessários à operação técnica (hospedagem em nuvem, banco de dados, envio de e-mails transacionais e meios de pagamento/NFS-e), vinculados por obrigações contratuais de sigilo e segurança e, quando houver servidores fora do Brasil, em observância ao **art. 33 da LGPD**.
+
+**7. Retenção, Segurança da Informação e Incidentes**
+- **7.1.** Dados cadastrais e anúncios permanecem ativos enquanto durar o vínculo ou publicação; logs de acesso são preservados pelo prazo mínimo de **6 meses** (Marco Civil); documentos fiscais pelo prazo legal aplicável (mínimo de 5 anos).
+- **7.2.** São adotadas medidas técnicas proporcionais de proteção (criptografia HTTPS/TLS, controle de acesso por menor privilégio e segregação de permissões), em conformidade com o art. 46 da LGPD. Em caso de incidente relevante, a ocorrência será comunicada à ANPD e aos titulares afetados nos termos do art. 48 e da Resolução CD/ANPD nº 15/2024.
+
+**8. Direitos do Titular (art. 18 da LGPD)**
+O titular pode solicitar a qualquer momento, pelo canal `privacidade@acomodaufla.com.br`: confirmação de tratamento, acesso aos dados, correção de dados inexatos, anonimização/bloqueio/eliminação de dados desnecessários, portabilidade quando aplicável, informação sobre compartilhamentos e revogação de consentimento. As solicitações serão respondidas em formato simplificado de imediato ou por declaração completa em até **15 dias** (art. 19 da LGPD).
+
+---
+
+#### PARTE II — TERMOS DE USO SIMULADOS (ACOMODA UFLA)
+
+**1. Aceitação e Objeto**
+O acesso ou utilização da plataforma **Acomoda UFLA** implica a leitura e concordância com estes Termos de Uso. A plataforma tem por objeto exclusivo a divulgação digital padronizada de vagas em moradias estudantis (repúblicas, apartamentos compartilhados, kitnets e pensionatos) em Lavras/MG, além da exibição de espaços publicitários B2B hiperlocais.
+
+**2. Gratuidade para Estudantes e Modelo de Sustentabilidade**
+A navegação, busca, filtragem e contato com ofertantes são **100% gratuitos para estudantes**. Na operação comercial simulada, a plataforma é sustentada por planos de publicidade B2B direcionados a comércios e serviços locais.
+
+**3. CLÁUSULA ESSENCIAL — ISENÇÃO DE INTERMEDIAÇÃO IMOBILIÁRIA**
+> **O ACOMODA UFLA NÃO É UMA IMOBILIÁRIA, NÃO ATUA COMO CORRETOR DE IMÓVEIS (SISTEMA COFECI/CRECI) E NÃO INTERMEDEIA LOCAÇÕES.**
+
+- **3.1.** Em estrita coerência com a Cláusula 2ª do Contrato Social Simulado (e exclusão dos CNAEs `6821-8/01` e `6821-8/02`), a plataforma limita-se a atuar como **vitrine/portal de classificados digitais**, fornecendo filtros e contato direto via WhatsApp entre interessados e responsáveis pelas moradias.
+- **3.2.** O Acomoda UFLA **não participa** de negociações, vistorias, elaboração ou assinatura de contratos de locação, recebimento de aluguéis, cobrança de taxas de corretagem, guarda de cauções ou resolução de conflitos entre moradores e locadores.
+- **3.3.** A veracidade das informações anunciadas, a regularidade documental do imóvel e o cumprimento de eventuais acordos de convivência ou locação são de **responsabilidade exclusiva do anunciante e das partes contratantes**.
+
+**4. Obrigações dos Anunciantes de Moradia e Comércios B2B**
+Ao publicar um anúncio, o ofertante declara e compromete-se a:
+- **4.1. Transparência financeira:** informar de maneira clara e verdadeira o valor do aluguel base e todas as despesas acessórias conhecidas (condomínio, IPTU, água, energia, internet, gás e taxa de limpeza), além de indicar quando houver custos variáveis ou exigência de caução.
+- **4.2. Veracidade e licitude:** publicar apenas vagas reais, com fotos compatíveis e regras de convivência verdadeiras, sendo expressamente vedados anúncios falsos, fraudes de caução antecipada, conteúdo discriminatório ilegal ou violação de direitos de terceiros.
+- **4.3. Atualização:** remover ou solicitar a remoção imediata do anúncio assim que a vaga for preenchida.
+
+**5. Deveres de Cautela dos Estudantes Buscadores**
+Recomenda-se aos estudantes que: (a) realizem visita presencial ao imóvel (ou videochamada em tempo real) antes de efetuar qualquer pagamento; (b) desconfiem de pedidos de transferência antecipada ou depósito de "reserva/caução" antes da conferência do imóvel e da identidade do locador; e (c) formalizem por escrito as condições de rateio, entrada e saída com a moradia escolhida.
+
+**6. Moderação, Denúncias e Suspensão de Conteúdo**
+A plataforma reserva-se o direito de suspender ou excluir, a qualquer tempo e sem aviso prévio, anúncios denunciados por inconsistência financeira, suspeita de golpe, informações enganosas ou violação destes Termos ou da legislação vigente.
+
+**7. Propriedade Intelectual e Independência Institucional em Relação à UFLA**
+- **7.1.** O código-fonte do MVP acadêmico é licenciado sob a **Licença MIT** no repositório oficial (`https://github.com/Ez1309/empreendedorismo`). Em eventual versão comercial fechada, a interface, marca, layout e banco de dados constituirão propriedade intelectual exclusiva da **Acomoda UFLA LTDA**, vedada a cópia ou raspagem automatizada (*scraping*) sem autorização.
+- **7.2. Independência Institucional:** O **Acomoda UFLA** é uma iniciativa independente desenvolvida por estudantes na disciplina de Empreendedorismo em Sistemas de Informação, **não possuindo vínculo administrativo, financeiro ou chancela oficial da Universidade Federal de Lavras (UFLA)**. Em caso de operação comercial real, a marca definitiva observará a Lei da Propriedade Industrial (Lei nº 9.279/1996, art. 124, IV) e eventual autorização institucional ou adoção de denominação própria (Tópico 30).
+
+**8. Limitação de Responsabilidade e Foro**
+Nos limites permitidos pela legislação brasileira, o Acomoda UFLA não se responsabiliza por prejuízos decorrentes de negociações realizadas diretamente fora da plataforma, indisponibilidade temporária de infraestrutura ou declarações inverídicas de terceiros anunciantes. Fica eleito o foro da **Comarca de Lavras/MG** para dirimir eventuais controvérsias oriundas destes Termos.

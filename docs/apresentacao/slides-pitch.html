@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pitch — Acomoda UFLA</title>
+  <style>
+    :root {
+      --green: #006B3E;
+      --green-soft: #EEF6F1;
+      --lime: #A8CF45;
+      --ink: #19261E;
+      --muted: #52665A;
+      --line: #DDE8E1;
+      --bg: #FFFFFF;
+      --dark-bg: #171825;
+      --dark-surface: #212337;
+      --dark-pastel: #8FD1A8;
+      --dark-line: #30334D;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #11131D;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+
+    /* Slide widescreen 16:9 com bastante respiro */
+    .slide {
+      width: 13.333in;
+      height: 7.5in;
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+      padding: 0.58in 0.78in 0.62in 0.78in;
+      display: block;
+    }
+
+    .slide.soft {
+      background: #F8FBF9;
+    }
+
+    .slide.dark {
+      background: var(--dark-bg);
+      color: #FAFAFF;
+    }
+
+    .slide.hero {
+      background: linear-gradient(135deg, #005430 0%, #006B3E 62%, #0B7A4B 100%);
+      color: #FFFFFF;
+    }
+
+    /* Cabeçalho minimalista */
+    .head {
+      margin-bottom: 0.36in;
+      padding-bottom: 0.16in;
+      border-bottom: 1.5px solid var(--line);
+    }
+
+    .slide.dark .head {
+      border-bottom-color: var(--dark-line);
+    }
+
+    .slide.hero .head {
+      border-bottom-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .eyebrow {
+      font-size: 9.5pt;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 6px;
+    }
+
+    .slide.dark .eyebrow {
+      color: var(--dark-pastel);
+    }
+
+    .slide.hero .eyebrow {
+      color: var(--lime);
+    }
+
+    h1 {
+      font-size: 46pt;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.08;
+    }
+
+    h2 {
+      font-size: 26pt;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    .slide.dark h2 {
+      color: #FAFAFF;
+    }
+
+    .slide.hero h2 {
+      color: #FFFFFF;
+    }
+
+    .lead {
+      font-size: 13.5pt;
+      color: var(--muted);
+      margin-top: 8px;
+      max-width: 9.5in;
+    }
+
+    /* Rodapé discreto */
+    .foot {
+      position: absolute;
+      left: 0.78in;
+      right: 0.78in;
+      bottom: 0.24in;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 9pt;
+      color: #718579;
+    }
+
+    .slide.dark .foot {
+      color: #8D94AE;
+    }
+
+    .slide.hero .foot {
+      color: #CBE5D4;
+    }
+
+    /* Grids limpos */
+    .g2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 0.38in;
+      align-items: start;
+    }
+
+    .g2-wide {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 0.38in;
+      align-items: start;
+    }
+
+    .g3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.28in;
+      align-items: stretch;
+    }
+
+    /* Blocos planos e leves (sem bordas pesadas) */
+    .panel {
+      background: #F7FAF8;
+      border-radius: 14px;
+      padding: 0.26in 0.28in;
+      border-left: 4px solid var(--green);
+      min-width: 0;
+    }
+
+    .panel-clean {
+      background: #FFFFFF;
+      border-radius: 14px;
+      padding: 0.24in 0.26in;
+      border: 1px solid var(--line);
+      min-width: 0;
+    }
+
+    .panel-green {
+      background: var(--green);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 0.26in 0.28in;
+      min-width: 0;
+    }
+
+    .slide.dark .panel {
+      background: var(--dark-surface);
+      border-left: 4px solid var(--dark-pastel);
+    }
+
+    .panel h3,
+    .panel-clean h3 {
+      font-size: 14pt;
+      font-weight: 700;
+      color: var(--green);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .slide.dark .panel h3 {
+      color: var(--dark-pastel);
+    }
+
+    .panel-green h3 {
+      font-size: 14pt;
+      font-weight: 700;
+      color: var(--lime);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Números grandes de impacto */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.28in;
+      margin-bottom: 0.34in;
+    }
+
+    .kpi {
+      padding: 0.18in 0.22in;
+      background: #F7FAF8;
+      border-radius: 14px;
+      border-top: 4px solid var(--green);
+    }
+
+    .kpi-num {
+      font-size: 36pt;
+      font-weight: 800;
+      color: var(--green);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .kpi-txt {
+      font-size: 11.5pt;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Listas curtas e espaçadas */
+    ul.pts {
+      display: block;
+      list-style-type: disc;
+      margin-left: 18px;
+      font-size: 12.2pt;
+      line-height: 1.45;
+    }
+
+    ul.pts li {
+      margin-bottom: 10px;
+      padding-left: 4px;
+    }
+
+    ul.pts li:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.pts li::marker {
+      color: var(--green);
+    }
+
+    .slide.dark ul.pts li::marker {
+      color: var(--dark-pastel);
+    }
+
+    .panel-green ul.pts li::marker,
+    .slide.hero ul.pts li::marker {
+      color: var(--lime);
+    }
+
+    /* Imagens limpas */
+    .shot {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px;
+      text-align: center;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .shot img {
+      width: 100%;
+      height: 3.95in;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .shot-cap {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 10px;
+    }
+
+    .shot-sub {
+      font-size: 9.5pt;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Passo horizontal (Slide 9) */
+    .steps-row {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0.14in;
+      margin-top: 0.24in;
+    }
+
+    .step-pill {
+      background: var(--green-soft);
+      border-radius: 10px;
+      padding: 10px 10px;
+      text-align: center;
+    }
+
+    .step-n {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--green);
+      margin-bottom: 2px;
+    }
+
+    .step-t {
+      font-size: 10pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Capa & Encerramento */
+    .hero-wrap {
+      padding-top: 0.55in;
+    }
+
+    .hero-desc {
+      font-size: 16.5pt;
+      color: #E5F5EB;
+      max-width: 9.2in;
+      margin-top: 16px;
+      line-height: 1.45;
+    }
+
+    .hero-team {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.2in;
+      margin-top: 0.55in;
+    }
+
+    .hero-person {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 0.16in 0.18in;
+    }
+
+    .hero-person strong {
+      display: block;
+      font-size: 11.5pt;
+      color: #FFFFFF;
+    }
+
+    .hero-person span {
+      display: block;
+      font-size: 9.5pt;
+      color: #CBE5D4;
+      margin-top: 4px;
+    }
+
+    .hero-url {
+      display: inline-block;
+      margin-top: 0.32in;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(168, 207, 69, 0.65);
+      border-radius: 999px;
+      padding: 9px 20px;
+      font-size: 11pt;
+      color: #FFFFFF;
+    }
+
+    /* Diagrama limpo do Modelo de Negócio (Slide 7) */
+    .flow-col {
+      background: #F7FAF8;
+      border-radius: 14px;
+      padding: 0.24in;
+      border-top: 4px solid var(--green);
+    }
+
+    .flow-col.center {
+      background: var(--green);
+      color: #FFFFFF;
+      border-top-color: var(--lime);
+    }
+
+    .flow-col h3 {
+      font-size: 14pt;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--green);
+    }
+
+    .flow-col.center h3 {
+      color: var(--lime);
+    }
+
+    .badge-tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 9.5pt;
+      font-weight: 700;
+      background: var(--green-soft);
+      color: var(--green);
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+
+    /* Navegação em tela */
+    @media screen {
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 24px 0 72px 0;
+        gap: 28px;
+      }
+
+      .slide {
+        box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+        border-radius: 10px;
+      }
+
+      .nav-bar {
+        position: fixed;
+        bottom: 14px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: rgba(23, 24, 37, 0.92);
+        color: #FAFAFF;
+        border: 1px solid #33364F;
+        border-radius: 999px;
+        padding: 8px 18px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 10pt;
+        z-index: 999;
+      }
+
+      .nav-bar button {
+        background: var(--green);
+        color: #FFFFFF;
+        border: none;
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    }
+
+    /* Impressão / PDF */
+    @page {
+      size: 13.333in 7.5in;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .nav-bar {
+        display: none !important;
+      }
+
+      .slide {
+        width: 13.333in;
+        height: 7.495in;
+        margin: 0;
+        box-shadow: none;
+        border-radius: 0;
+      }
+
+      .slide:not(:last-child) {
+        page-break-after: always;
+        break-after: page;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SLIDE 1: CAPA -->
+  <section class="slide hero" id="slide-1">
+    <div class="hero-wrap">
+      <div class="eyebrow">Empreendedorismo em Sistemas de Informação • DCC / UFLA (2026/2)</div>
+      <h1>Acomoda UFLA</h1>
+      <p class="hero-desc">
+        Ajudamos estudantes da UFLA a encontrar moradia compartilhada em Lavras com
+        <strong>preço real transparente</strong> e <strong>convivência compatível</strong>, direto no WhatsApp.
+      </p>
+
+      <div class="hero-url">
+        <strong>MVP ao vivo:</strong> https://ez1309.github.io/empreendedorismo/
+      </div>
+
+      <div class="hero-team">
+        <div class="hero-person">
+          <strong>Ezequiel Dominguez</strong>
+          <span>Tecnologia e Produto</span>
+        </div>
+        <div class="hero-person">
+          <strong>Lucas Emanuel</strong>
+          <span>Jurídico e Operações</span>
+        </div>
+        <div class="hero-person">
+          <strong>Nicolas Matheus</strong>
+          <span>Dados, LGPD e Design</span>
+        </div>
+        <div class="hero-person">
+          <strong>Anthony Jose</strong>
+          <span>Comercial e Financeiro</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot">
+      <span>github.com/Ez1309/empreendedorismo</span>
+      <span>1 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: O PROBLEMA -->
+  <section class="slide" id="slide-2">
+    <div class="head">
+      <div class="eyebrow">01 • O Problema</div>
+      <h2>Procurar vaga em Lavras hoje é caro, confuso e arriscado</h2>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-num">100%</div>
+        <div class="kpi-txt">não sabiam o custo mensal real antes de fechar</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">85,7%</div>
+        <div class="kpi-txt">já desistiram ou mudaram por conflito de convivência</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">4,43 / 5</div>
+        <div class="kpi-txt">nota média de dificuldade na busca (71,4% com estresse)</div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="panel">
+        <h3>Para quem busca vaga</h3>
+        <ul class="pts">
+          <li>Anúncios soltos no WhatsApp e Facebook, sem padrão.</li>
+          <li><strong>"Contas invisíveis"</strong> (água, luz, internet, condomínio) escondidas.</li>
+          <li>Medo de golpes e zero filtro de rotina da casa.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Para quem oferece vaga</h3>
+        <ul class="pts">
+          <li>Quarto vazio gera <strong>rateio imediato</strong> no bolso dos moradores.</li>
+          <li>Perda de tempo respondendo perfis incompatíveis.</li>
+          <li>Imobiliárias não atendem divisão de quartos.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Pesquisa com estudantes na Entrega 2 (n = 13 respondentes)</span>
+      <span>2 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: A OPORTUNIDADE EM LAVRAS -->
+  <section class="slide soft" id="slide-3">
+    <div class="head">
+      <div class="eyebrow">02 • O Mercado Local</div>
+      <h2>Demanda estudantil constante todos os semestres em Lavras</h2>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi" style="background: #FFFFFF;">
+        <div class="kpi-num">7.207</div>
+        <div class="kpi-txt">alunos de fora entre os 9.258 graduandos da UFLA</div>
+      </div>
+      <div class="kpi" style="background: #FFFFFF;">
+        <div class="kpi-num">~1.135</div>
+        <div class="kpi-txt">novos calouros migrantes chegando por semestre</div>
+      </div>
+      <div class="kpi" style="background: #FFFFFF;">
+        <div class="kpi-num">343</div>
+        <div class="kpi-txt">vagas na Moradia Universitária oficial (demanda reprimida)</div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="panel-clean">
+        <h3>Por que o mercado é recorrente</h3>
+        <ul class="pts">
+          <li>Dois grandes picos por ano (SISU, PAS e início das aulas).</li>
+          <li>Estudantes preferem dividir apartamentos com 2 a 4 pessoas afins.</li>
+        </ul>
+      </div>
+      <div class="panel-clean">
+        <h3>Por que os canais atuais falham</h3>
+        <ul class="pts">
+          <li>Grupos de mensagem são fechados e não permitem filtrar.</li>
+          <li>Concorrente local (Morapp) tem baixa tração (~9 repúblicas).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Dados institucionais da UFLA e levantamento secundário (evidencias.md)</span>
+      <span>3 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: NOSSO DIFERENCIAL -->
+  <section class="slide" id="slide-4">
+    <div class="head">
+      <div class="eyebrow">03 • Nossa Solução</div>
+      <h2>Três diferenciais claros para decidir sem surpresas</h2>
+    </div>
+
+    <div class="g3">
+      <div class="panel-green">
+        <h3>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A8CF45" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+          1. Preço Real Aberto
+        </h3>
+        <ul class="pts">
+          <li>Aluguel + água, luz, internet, condomínio, IPTU e gás somados no card.</li>
+          <li>Aviso claro se há contas variáveis ou caução.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#006B3E" stroke-width="2.2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          2. Fit de Convivência
+        </h3>
+        <ul class="pts">
+          <li>Orçamento máximo calculado sobre o <strong>total mensal</strong>.</li>
+          <li>Filtros de distância até a UFLA, perfil, pets, fumantes e silêncio.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#006B3E" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          3. Direto no WhatsApp
+        </h3>
+        <ul class="pts">
+          <li>Comparação em modal ou nova aba (<code>?vaga=ID</code>).</li>
+          <li>Contato direto com o morador em 1 clique, sem imobiliária.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>O estudante só chama no WhatsApp quando o orçamento e a rotina já combinam</span>
+      <span>4 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: MVP NO AR -->
+  <section class="slide soft" id="slide-5">
+    <div class="head">
+      <div class="eyebrow">04 • Produto Funcionando</div>
+      <h2>MVP publicado com fluxo completo ponta a ponta</h2>
+    </div>
+
+    <div class="g3">
+      <div class="shot">
+        <img src="../../evidencias/imagens/print-home-mvp.png" alt="Tela inicial do Acomoda UFLA" />
+        <div class="shot-cap">1. Catálogo Claro &amp; Escuro</div>
+        <div class="shot-sub">10 imóveis simulados de Lavras</div>
+      </div>
+      <div class="shot">
+        <img src="../../evidencias/imagens/print-filtros.png" alt="Filtros e ordenação do MVP" />
+        <div class="shot-cap">2. Filtros Cruzados</div>
+        <div class="shot-sub">Preço total, distância e convivência</div>
+      </div>
+      <div class="shot">
+        <img src="../../evidencias/imagens/print-detalhes.png" alt="Tabela de custos abertos" />
+        <div class="shot-cap">3. Contas Abertas + WhatsApp</div>
+        <div class="shot-sub">Transparência antes do contato</div>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Disponível em https://ez1309.github.io/empreendedorismo/</span>
+      <span>5 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 6: VALIDAÇÃO E PIVÔS -->
+  <section class="slide" id="slide-6">
+    <div class="head">
+      <div class="eyebrow">05 • Validação &amp; Aprendizado</div>
+      <h2>Testado com estudantes e ajustado por evidências reais</h2>
+    </div>
+
+    <div class="g2">
+      <div class="panel">
+        <h3>Teste de Usabilidade do MVP (Entrega 4)</h3>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 12px 0 16px 0;">
+          <div style="background: #FFFFFF; border-radius: 10px; padding: 12px 14px;">
+            <div style="font-size: 26pt; font-weight: 800; color: var(--green); line-height: 1.1;">100%</div>
+            <div style="font-size: 10pt; color: var(--muted);">completaram as 3 missões</div>
+          </div>
+          <div style="background: #FFFFFF; border-radius: 10px; padding: 12px 14px;">
+            <div style="font-size: 26pt; font-weight: 800; color: var(--green); line-height: 1.1;">4,8 / 5</div>
+            <div style="font-size: 10pt; color: var(--muted);">nota média de usabilidade</div>
+          </div>
+        </div>
+        <ul class="pts">
+          <li>Tabela de contas abertas trouxe segurança imediata.</li>
+          <li>Pedidos dos testes: mapa, gaveta mobile e mais fotos.</li>
+        </ul>
+      </div>
+
+      <div style="display: block;">
+        <div class="panel-clean" style="margin-bottom: 0.22in; border-left: 4px solid var(--green);">
+          <h3 style="margin-bottom: 6px;">1º Pivô • Modelo de Receita</h3>
+          <p style="font-size: 11.5pt; color: var(--ink);">
+            <strong>Antes:</strong> cobrar taxa de R$ 5–10 dos estudantes.<br/>
+            <strong>Agora:</strong> <strong>100% grátis para alunos</strong> + publicidade local B2B.
+          </p>
+        </div>
+        <div class="panel-clean" style="border-left: 4px solid var(--green);">
+          <h3 style="margin-bottom: 6px;">2º Pivô • Arquitetura do MVP</h3>
+          <p style="font-size: 11.5pt; color: var(--ink);">
+            <strong>Antes:</strong> backend Java/Spring + PostgreSQL.<br/>
+            <strong>Agora:</strong> <strong>SPA React estática no GitHub Pages</strong> (custo R$ 0).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Hipótese de valor confirmada na Entrega 4 • Pivôs registrados na Seção 6.4</span>
+      <span>6 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 7: MODELO DE NEGÓCIO (LIMPO) -->
+  <section class="slide soft" id="slide-7">
+    <div class="head">
+      <div class="eyebrow">06 • Modelo de Negócio (BMC)</div>
+      <h2>Grátis para quem mora ou busca; receita vem do comércio local</h2>
+    </div>
+
+    <div class="g3">
+      <div class="flow-col">
+        <h3>Estudantes &amp; Repúblicas</h3>
+        <ul class="pts">
+          <li>Acesso e anúncio <strong>100% gratuitos</strong>.</li>
+          <li>Adoção rápida sem barreira de pagamento.</li>
+          <li>Forte tráfego nos picos do SISU e início de semestre.</li>
+        </ul>
+      </div>
+
+      <div class="flow-col center">
+        <h3>Acomoda UFLA</h3>
+        <ul class="pts">
+          <li>Centraliza a audiência universitária recém-chegada.</li>
+          <li>Organiza vagas por bairro, preço total e perfil.</li>
+          <li><strong>Zero comissão imobiliária</strong> ou intermediação.</li>
+        </ul>
+      </div>
+
+      <div class="flow-col">
+        <h3>Comércios de Lavras (B2B)</h3>
+        <ul class="pts">
+          <li>Planos de destaque e publicidade hiperlocal.</li>
+          <li>Restaurantes, lavanderias, internet, papelarias e fretes.</li>
+          <li>Alcance direto no momento em que o aluno se muda.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Síntese do Business Model Canvas (detalhado em evidencias/imagens/BMC.svg)</span>
+      <span>7 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 8: VIABILIDADE TÉCNICA E OPERACIONAL -->
+  <section class="slide" id="slide-8">
+    <div class="head">
+      <div class="eyebrow">07 • Viabilidade</div>
+      <h2>Custo zero no MVP e operação leve conciliada com a graduação</h2>
+    </div>
+
+    <div class="g2">
+      <div class="panel">
+        <h3>Viabilidade Técnica</h3>
+        <ul class="pts">
+          <li><strong>Stack moderna:</strong> React 19, Vite 8 e Tailwind CSS.</li>
+          <li><strong>Deploy contínuo:</strong> GitHub Actions + GitHub Pages a <strong>R$ 0</strong>.</li>
+          <li><strong>Pronto para crescer:</strong> camada de dados isolada (<code>useVagas.js</code>) facilita migrar para Supabase + login <code>@ufla.br</code>.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Viabilidade Operacional</h3>
+        <ul class="pts">
+          <li><strong>Modelo <em>self-service</em>:</strong> sem equipe de atendimento ou visitas.</li>
+          <li><strong>4 sócios, 4 frentes:</strong> Produto, Operações, Dados/UX e Comercial.</li>
+          <li><strong>Rotina enxuta:</strong> 8 h/semana no semestre (até 16 h nos 2 picos).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Seções 2.2 e 2.3 da Entrega 5</span>
+      <span>8 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 9: FORMALIZAÇÃO SIMULADA -->
+  <section class="slide soft" id="slide-9">
+    <div class="head">
+      <div class="eyebrow">08 • Formalização Empresarial Simulada (Acadêmica)</div>
+      <h2>Acomoda UFLA LTDA — Microempresa no Simples Nacional</h2>
+    </div>
+
+    <div class="g2">
+      <div class="panel-clean">
+        <h3>Sociedade e Proteção dos Fundadores</h3>
+        <ul class="pts">
+          <li><strong>LTDA / ME:</strong> comporta 4 sócios (25% cada; MEI/SLU não permitem).</li>
+          <li><strong>Acordo de Fundadores:</strong> <em>vesting</em> de 36 meses, <em>cliff</em> de 6 meses e regra de desempate (2×2).</li>
+        </ul>
+      </div>
+
+      <div class="panel-clean">
+        <h3>CNAEs Escolhidos (Sem Corretagem)</h3>
+        <div style="margin-top: 6px;">
+          <span class="badge-tag">Principal: 6319-4/00 (Portais na internet)</span>
+          <span class="badge-tag">6203-1/00 (Software)</span>
+          <span class="badge-tag">7319-0/03 (Marketing direto)</span>
+          <span class="badge-tag">7319-0/99 (Publicidade)</span>
+        </div>
+        <p style="font-size: 10.5pt; color: var(--muted); margin-top: 10px;">
+          Códigos de corretagem imobiliária foram descartados de propósito.
+        </p>
+      </div>
+    </div>
+
+    <div class="steps-row">
+      <div class="step-pill"><div class="step-n">PASSO 1</div><div class="step-t">Viabilidade JUCEMG</div></div>
+      <div class="step-pill"><div class="step-n">PASSO 2</div><div class="step-t">DBE Receita</div></div>
+      <div class="step-pill"><div class="step-n">PASSO 3</div><div class="step-t">Contrato Social</div></div>
+      <div class="step-pill"><div class="step-n">PASSO 4</div><div class="step-t">NIRE e CNPJ</div></div>
+      <div class="step-pill"><div class="step-n">PASSO 5</div><div class="step-t">Alvará Lavras</div></div>
+      <div class="step-pill"><div class="step-n">PASSO 6</div><div class="step-t">Simples &amp; NFS-e</div></div>
+    </div>
+
+    <div class="foot">
+      <span>Seção 3 e Apêndices A e B da Entrega 5 • Simulação sem valor jurídico</span>
+      <span>9 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 10: MARCA (INPI) E SOFTWARE -->
+  <section class="slide" id="slide-10">
+    <div class="head">
+      <div class="eyebrow">09 • Marca no INPI &amp; Propriedade Intelectual</div>
+      <h2>Busca real no INPI orienta marca comercial segura</h2>
+    </div>
+
+    <div class="g2-wide">
+      <div class="panel">
+        <h3>Resultados no INPI (29/11/2026) e Software</h3>
+        <ul class="pts">
+          <li><strong>"Acomoda UFLA" (exata):</strong> <strong>0</strong> processos encontrados.</li>
+          <li><strong>Radical "ACOMODA" (NCL 35, 36 e 42):</strong> 5, 4 e 1 processos verificados (sem marca igual para moradia estudantil).</li>
+          <li><strong>Sigla "UFLA":</strong> registro nº <code>818833564</code> em vigor da universidade — em uso comercial, pedir anuência (<strong>Nintec/UFLA</strong>) ou adotar nome próprio (ex.: <em>Acomoda Campus</em>).</li>
+          <li><strong>Software &amp; Licenças:</strong> Lei nº 9.609/98 (SHA-512) + 100% pacotes <strong>MIT/ISC</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="shot" style="padding: 12px;">
+        <img src="../../evidencias/imagens/pesquisa-inpi/inpi-sigla-ufla.png" alt="Print oficial do INPI para UFLA" style="height: 3.15in;" />
+        <div class="shot-cap">Print real no portal do INPI (29/11/2026)</div>
+        <div class="shot-sub">Registro nº 818833564 da Universidade Federal de Lavras</div>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Seções 4.1, 4.2 e 4.3 da Entrega 5 • 5 prints salvos em evidencias/imagens/pesquisa-inpi/</span>
+      <span>10 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 11: LGPD, SEGURANÇA, WCAG E ÉTICA -->
+  <section class="slide dark" id="slide-11">
+    <div class="head">
+      <div class="eyebrow">10 • Privacidade, Acessibilidade &amp; Ética</div>
+      <h2>LGPD na prática, alto contraste e transparência</h2>
+    </div>
+
+    <div class="g3">
+      <div class="panel">
+        <h3>LGPD &amp; Termos</h3>
+        <ul class="pts">
+          <li>Zero cadastro e zero cookies de rastreamento no MVP.</li>
+          <li>Nenhum dado pessoal sensível coletado.</li>
+          <li>Isenção expressa de intermediação imobiliária.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Segurança &amp; WCAG</h3>
+        <ul class="pts">
+          <li>100% HTTPS e links externos protegidos (<code>noopener</code>).</li>
+          <li>Contraste <strong>AAA</strong> (15,70:1 claro; 16,91:1 escuro).</li>
+          <li>Modo Escuro sem cores neon cansativas.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Ética &amp; Uso de IA</h3>
+        <ul class="pts">
+          <li>Pesquisas acadêmicas anônimas e voluntárias.</li>
+          <li>Vagas simuladas sem expor moradores reais.</li>
+          <li>IA usada só como apoio, com zero dado inventado.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Seções 4.4, 6.1, 6.2 e Apêndice C • Slide exibindo a paleta Dark Mode oficial do MVP</span>
+      <span>11 / 12</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 12: PRÓXIMOS PASSOS E CHAMADA PARA AÇÃO -->
+  <section class="slide hero" id="slide-12">
+    <div class="head">
+      <div class="eyebrow">11 • Próximos Passos &amp; Convite</div>
+      <h2>Da sala de aula para o dia a dia dos estudantes de Lavras</h2>
+    </div>
+
+    <div class="g3" style="margin-bottom: 0.34in;">
+      <div class="hero-person" style="padding: 0.22in;">
+        <strong style="color: var(--lime); font-size: 12pt;">1. Experiência Mobile &amp; Mapa</strong>
+        <span style="font-size: 11pt; color: #FFFFFF; margin-top: 8px;">Mapa por raio da UFLA, gaveta de filtros e galeria de fotos.</span>
+      </div>
+      <div class="hero-person" style="padding: 0.22in;">
+        <strong style="color: var(--lime); font-size: 12pt;">2. Segurança &amp; Comunidade</strong>
+        <span style="font-size: 11pt; color: #FFFFFF; margin-top: 8px;">Banco Supabase e login institucional <code>@ufla.br</code>.</span>
+      </div>
+      <div class="hero-person" style="padding: 0.22in;">
+        <strong style="color: var(--lime); font-size: 12pt;">3. Lançamento B2B</strong>
+        <span style="font-size: 11pt; color: #FFFFFF; margin-top: 8px;">Registro de marca e primeiros parceiros locais no SISU.</span>
+      </div>
+    </div>
+
+    <div style="background: rgba(0, 0, 0, 0.24); border: 1.5px solid rgba(168, 207, 69, 0.7); border-radius: 16px; padding: 0.24in 0.3in; display: flex; justify-content: space-between; align-items: center;">
+      <div>
+        <div style="font-size: 18pt; font-weight: 800; color: #FFFFFF;">Teste o MVP agora e fale com a nossa equipe!</div>
+        <div style="font-size: 12pt; color: #E2F4E8; margin-top: 6px;">
+          Acesse: <strong>https://ez1309.github.io/empreendedorismo/</strong>
+        </div>
+      </div>
+      <div style="text-align: right; font-size: 11pt; color: var(--lime); font-weight: 700;">
+        Obrigado pela atenção!<br/>
+        <span style="color: #FFFFFF; font-weight: 500;">Ezequiel • Lucas • Nicolas • Anthony</span>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Acomoda UFLA — Moradia estudantil transparente em Lavras/MG</span>
+      <span>12 / 12</span>
+    </div>
+  </section>
+
+  <!-- Navegação no navegador -->
+  <div class="nav-bar" id="nav-bar">
+    <button type="button" onclick="stepSlide(-1)">← Anterior</button>
+    <span id="slide-counter">1 / 12</span>
+    <button type="button" onclick="stepSlide(1)">Próximo →</button>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let current = 0;
+
+    function goToSlide(idx) {
+      current = Math.max(0, Math.min(slides.length - 1, idx));
+      slides[current].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      document.getElementById('slide-counter').textContent = `${current + 1} / ${slides.length}`;
+    }
+
+    function stepSlide(delta) {
+      goToSlide(current + delta);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') {
+        e.preventDefault();
+        stepSlide(1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        stepSlide(-1);
+      }
+    });
+  </script>
+</body>
+</html>
