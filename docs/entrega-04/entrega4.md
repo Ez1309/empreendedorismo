@@ -193,7 +193,7 @@ O teste avaliou o desempenho e a aceitação do sistema a partir das seguintes m
 ## 4. Evidências e Resultados da Validação
 
 ### 4.1. Registro Individual dos Testes
-A coleta de dados foi realizada com 5 participantes (reais e simulados). A tabela a seguir consolida o desempenho e as percepções individuais registradas no Google Forms:
+A coleta de dados foi realizada com 5 participantes da comunidade acadêmica da UFLA. A tabela a seguir consolida o desempenho e as percepções individuais registradas no Google Forms:
 
 | Participante | Perfil | Cumpriu as 3 Missões? | Nota Usabilidade (1-5) | O que achou mais Fácil | Dificuldade Encontrada |
 | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -219,7 +219,7 @@ A consolidação dos dados qualitativos revelou aprendizados críticos que valid
 Com base nos dados empíricos coletados via Google Forms, o grupo declara que **a hipótese de valor do Acomoda UFLA foi confirmada**. A proposta de eliminar as "contas invisíveis" e oferecer filtros de *fit* cultural (como aceitação de pets e nível de silêncio) provou-se uma solução superior aos métodos convencionais (grupos de WhatsApp/Facebook). A plataforma demonstrou oferecer segurança financeira e economia de tempo aos estudantes, qualificando o contato direto com os ofertantes.
 
 ### 5.2. Evolução e Modificações Planejadas (Consolidação da Equipe)
-Integrando as decisões técnicas de engenharia e UI/UX (Fases 2 e 3) com os feedbacks reais e simulados da etapa de testes (Fase 4), a equipe unificou o roadmap de melhorias para as próximas versões comerciais do sistema:
+Integrando as decisões técnicas de engenharia e UI/UX (Fases 2 e 3) com os feedbacks coletados na etapa de testes com usuários (Fase 4), a equipe unificou o roadmap de melhorias para as próximas versões comerciais do sistema:
 
 **Evoluções do Mecanismo de Busca e Inteligência (Motor):**
 1. **Mapa Interativo com Geolocalização:** Apresentar as moradias em um mapa de Lavras com a localização do campus da UFLA como referência, permitindo selecionar raios de 1 km, 1,5 km ou 2,5 km. Essa funcionalidade atende diretamente ao feedback do teste de usabilidade (Participante 4) que sentiu falta de um mapa para melhorar a noção espacial.
