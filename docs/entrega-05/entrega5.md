@@ -17,6 +17,18 @@
 
 ## 2. Análise de Viabilidade
 
+### 2.1. Viabilidade Mercadológica (Tópico 21 do Relatório)
+
+A viabilidade mercadológica do **Acomoda UFLA** foi dimensionada a partir dos dados institucionais da Universidade Federal de Lavras (Painéis UFLA) e do IBGE levantados na Entrega 1, combinados às evidências empíricas coletadas na Entrega 2, que confirmaram falhas graves de transparência financeira (100% dos entrevistados relataram "contas invisíveis") e alta dificuldade na busca por moradia (nota média de $4,43/5,0$).
+
+| Nível de Mercado | Definição no Contexto do Projeto | Dimensionamento Estimado | Base de Cálculo e Premissas |
+|---|---|---|---|
+| **TAM** (*Total Addressable Market*) | Mercado total de estudantes universitários migrantes em cidades universitárias de porte médio em Minas Gerais (Lavras, Viçosa, São João del-Rei, Alfenas e Ouro Preto) e ecossistema local de serviços. | **~45.000 estudantes migrantes** + **~2.500 comércios locais** no entorno dos campi | Replicabilidade do modelo de portal hiperlocal para outras IFES mineiras com forte fluxo migratório estudantil. |
+| **SAM** (*Serviceable Available Market*) | Mercado endereçável em **Lavras/MG (UFLA)**: estudantes migrantes dependentes do mercado privado de moradia e comércios/serviços do entorno do campus. | **6.864 estudantes migrantes** (demanda recorrente) + **~1.135 novos calouros/semestre** + **~350 comércios locais B2B** | Dos **7.207 estudantes migrantes** matriculados na UFLA, apenas **343** são atendidos pela Moradia Universitária pública (~$4,8\%$), restando 6.864 no mercado privado. |
+| **SOM** (*Serviceable Obtainable Market* — Ano 1) | Parcela realista capturável nos primeiros 12 meses de operação focada na UFLA. | **350 a 500 estudantes ativos/semestre** ($10\%$ a $15\%$ do fluxo semestral de busca) e **12 a 20 anunciantes B2B recorrentes** | Adoção orgânica via grupos de calouros (SISU/PAS), Centros Acadêmicos e QR Codes no campus, convertendo ~$3,5\%$ a $6\%$ dos comércios-alvo locais. |
+
+**Demanda B2B hiperlocal:** Como a plataforma é 100% gratuita para estudantes (1º Pivô, Seção 6.4), a captura de valor ocorre junto a negócios de Lavras que dependem diretamente do público universitário nos picos de mudança e início de semestre — como provedores de internet fibra, fretes e mudanças, restaurantes/marmitarias, lavanderias, papelarias e academias. Para esses anunciantes, o portal oferece segmentação geográfica e demográfica qualificada (estudantes em fase de instalação na cidade) a um custo mensal substancialmente inferior ao de mídias tradicionais locais.
+
 ### 2.2. Viabilidade Técnica (Tópico 22 do Relatório)
 
 A viabilidade técnica do **Acomoda UFLA** foi comprovada diretamente pela construção e publicação do MVP funcional em ambiente público. Para validar a proposta de valor sem desperdício de tempo com infraestrutura complexa, o grupo optou por uma arquitetura **SPA (*Single Page Application*) exclusivamente frontend em React 19, Vite 8 e Tailwind CSS**, operando sem backend dinâmico e consumindo um contrato de dados estruturado (`frontend/src/data/vagas_mock.json`).
@@ -33,6 +45,35 @@ A viabilidade operacional avalia se a equipe consegue manter o serviço funciona
 - **Modelo *self-service* sem intermediação manual:** O sistema não atua como imobiliária nem intermedeia negociações, visitas ou pagamentos. O próprio estudante filtra as vagas e aciona diretamente o responsável pelo imóvel via WhatsApp (`wa.me`), eliminando a necessidade de equipe de atendimento em tempo integral.
 - **Divisão clara de papéis e carga horária compatível:** Conforme formalizado no Acordo de Fundadores (Apêndice B), cada sócio assume uma frente específica (Tecnologia/Produto, Operações/Societário, Design/Dados e Comercial/Financeiro), com dedicação estimada de 8 horas semanais na rotina normal.
 - **Alinhamento à sazonalidade acadêmica:** A demanda por moradia em Lavras concentra-se em dois picos principais por ano (início de cada semestre letivo e chamadas do SISU/PAS). Isso permite que a equipe concentre esforços de divulgação, moderação de anúncios e prospecção de comércios locais nesses períodos, mantendo rotinas leves de manutenção técnica e moderação assíncrona (via canal de denúncia) no restante do semestre.
+
+### 2.4. Viabilidade Financeira Inicial (Tópico 24 do Relatório)
+
+A estrutura financeira do **Acomoda UFLA** foi projetada para manter a operação extremamente enxuta (*bootstrapping*), aproveitando o custo zero de infraestrutura do MVP na fase de validação e escalando os gastos apenas conforme a entrada de receita B2B recorrente.
+
+#### Investimento inicial (pré-operacional) vs. custos operacionais mensais
+
+Em coerência com a Seção 3.2 (Capital Social simulado de **R\$ 4.000,00**) e a Seção 3.4 (abertura em Lavras/MG), os desembolsos dividem-se em custos pontuais de formalização e custos fixos mensais:
+
+| Categoria de Custo | Fase MVP Atual (Acadêmica) | Fase Operação Comercial (Ano 1) | Observação e Destinação |
+|---|---:|---:|---|
+| **Investimento Inicial (CAPEX / Abertura — pontual)** | **R\$ 0,00** | **R\$ 685,00** *(único)* | Taxa JUCEMG (~R\$ 220), Certificado Digital e-CPF A1 (~R\$ 160), taxas municipais/alvará em Lavras (~R\$ 120) e registro de software no INPI (~R\$ 185, Seção 4.2). Coberto pelo capital social, restando **R\$ 3.315,00** de reserva de caixa. |
+| Contabilidade online (ME / Simples Nacional) | R\$ 0,00 | R\$ 189,00/mês | Escrituração fiscal, apuração do DAS, folha/Fator R e obrigações acessórias. |
+| Infraestrutura em nuvem (Supabase + hospedagem) | R\$ 0,00 | R\$ 60,00/mês | Média anual considerando camada gratuita nos meses iniciais e plano pago para banco PostgreSQL/Storage. |
+| Domínio `.com.br` (`acomodaufla.com.br`) | R\$ 0,00 | R\$ 4,00/mês | Referente ao registro anual de R\$ 40,00 no Registro.br rateado mensalmente. |
+| Marketing local e materiais gráficos | R\$ 0,00 | R\$ 97,00/mês | Impressão de cartazes com QR Code para RU/CAS e ações de divulgação nos picos SISU/PAS. |
+| **Total de Custo Fixo Mensal (OPEX Fixo)** | **R\$ 0,00/mês** | **R\$ 350,00/mês** | **R\$ 4.200,00/ano** (antes de retirada de pró-labore, conforme Cláusula 6ª do Contrato Social). |
+
+#### Análise do Ponto de Equilíbrio (*Break-even*)
+
+Considerando o **ticket médio B2B ponderado de R\$ 110,00/mês** (Seção 5.2), a tributação inicial de **$6,0\%$** no Simples Nacional (Anexo III, Seção 5.1) e tarifa média de **$1,5\%$** de cobrança via Pix/boleto:
+
+- **Receita unitária média por anunciante:** $\text{R\$ } 110,00/\text{mês}$
+- **Deduções variáveis por anunciante:** $\text{R\$ } 6,60\text{ (DAS } 6\%) + \text{R\$ } 1,65\text{ (tarifa } 1,5\%) = \text{R\$ } 8,25/\text{mês}$
+- **Margem de contribuição unitária:** $\text{R\$ } 110,00 - \text{R\$ } 8,25 = \mathbf{\text{R\$ } 101,75/\text{mês}}$ ($92,5\%$)
+
+$$\text{Ponto de Equilíbrio Operacional} = \frac{\text{Custo Fixo Mensal}}{\text{Margem de Contribuição Unitária}} = \frac{350,00}{101,75} \approx 3,44 \implies \mathbf{4\text{ anunciantes ativos/mês}}$$
+
+Com apenas **4 comércios locais assinantes**, a receita bruta mensal atinge **R\$ 440,00**, cobrindo integralmente os tributos (R\$ 26,40), tarifas (R\$ 6,60) e custos fixos (R\$ 350,00), com superávit operacional de **R\$ 57,00/mês**. Caso a sociedade opte futuramente por instituir pró-labore de 1 salário mínimo para um administrador (estimado em ~R\$ 1.800,00/mês com encargos previdenciários, totalizando R\$ 2.150,00/mês de custo fixo), o ponto de equilíbrio passa a ser de **22 anunciantes ativos/mês**.
 
 ---
 
@@ -64,18 +105,18 @@ A escolha recai sobre a **Sociedade Empresária Limitada (LTDA), enquadrada como
 
 | Alternativa | Sócios permitidos | Responsabilidade do titular | Adequação ao Acomoda UFLA |
 |---|---|---|---|
-| **MEI** | Apenas 1 titular; não admite sócio | Ilimitada (confunde-se com o patrimônio pessoal) | ❌ Inviável: somos 4 fundadores, e as atividades de portal, software e publicidade não constam entre as permitidas ao MEI. O teto de faturamento anual (R$ 81 mil) também limita o crescimento. |
+| **MEI** | Apenas 1 titular; não admite sócio | Ilimitada (confunde-se com o patrimônio pessoal) | ❌ Inviável: somos 4 fundadores, e as atividades de portal, software e publicidade não constam entre as permitidas ao MEI. O teto de faturamento anual (R\$ 81 mil) também limita o crescimento. |
 | **Empresário Individual (EI)** | Apenas 1 titular | Ilimitada | ❌ Inviável: um único titular e nenhuma proteção patrimonial. |
 | **SLU** (Sociedade Limitada Unipessoal) | Apenas 1 sócio | Limitada ao capital | ❌ Inviável: foi criada para um único sócio (Lei nº 13.874/2019). |
 | **Sociedade Anônima (S.A.)** | 2 ou mais acionistas | Limitada às ações | ❌ Desproporcional: exige estrutura de governança, publicações e custo incompatíveis com uma startup em fase inicial. |
-| **Inova Simples** (art. 65-A da LC 123/2006) | Regime facilitado para empresas que testam um modelo de negócio inovador | Depende do tipo societário adotado | ⚠️ Possível como etapa inicial: abertura simplificada e limite de receita bruta de R$ 81 mil/ano, mas com prazo máximo de enquadramento e necessidade de migração posterior. |
+| **Inova Simples** (art. 65-A da LC 123/2006) | Regime facilitado para empresas que testam um modelo de negócio inovador | Depende do tipo societário adotado | ⚠️ Possível como etapa inicial: abertura simplificada e limite de receita bruta de R\$ 81 mil/ano, mas com prazo máximo de enquadramento e necessidade de migração posterior. |
 | **LTDA (ME / Simples Nacional)** | 2 ou mais sócios | **Limitada ao valor das quotas** (art. 1.052 do Código Civil) | ✅ **Escolhida.** |
 
 **Por que a LTDA é a melhor opção:**
 
 1. **Comporta os quatro sócios** em partes iguais, o que reflete a divisão real de trabalho do grupo.
 2. **Protege o patrimônio pessoal.** A responsabilidade de cada sócio fica restrita ao valor de suas quotas, desde que o capital esteja integralizado. Isso importa porque a plataforma intermedeia anúncios de terceiros e está sujeita a riscos como anúncios falsos e golpes.
-3. **Permite o Simples Nacional.** Uma ME pode ter receita bruta anual de até R$ 360 mil (LC 123/2006), faixa compatível com os cenários de receita do Ano 1 (Tópico 34), e recolhe os tributos em guia única (DAS).
+3. **Permite o Simples Nacional.** Uma ME pode ter receita bruta anual de até R\$ 360 mil (LC 123/2006), faixa compatível com os cenários de receita do Ano 1 (Tópico 34), e recolhe os tributos em guia única (DAS).
 4. **Aceita os CNAEs pretendidos** (Tópico 28), inclusive o de portais de internet (6319-4/00), que não é permitido ao MEI.
 5. **Facilita a futura captação e a entrada ou saída de sócios** por simples cessão de quotas, com regras já previstas no Acordo de Fundadores.
 
@@ -89,9 +130,9 @@ A escolha recai sobre a **Sociedade Empresária Limitada (LTDA), enquadrada como
 
 #### Capital social e quotas
 
-O capital social simulado é de **R$ 4.000,00**, dividido em **4.000 quotas de R$ 1,00**, integralizado **à vista, em moeda corrente nacional**, no ato da constituição. O Código Civil proíbe que o capital da LTDA seja integralizado com prestação de serviços (art. 1.055, § 2º). Por isso, o trabalho de desenvolvimento dos fundadores **não** compõe o capital. Esse trabalho é regulado pelo Acordo de Fundadores (Apêndice B) e pela cessão de propriedade intelectual.
+O capital social simulado é de **R\$ 4.000,00**, dividido em **4.000 quotas de R\$ 1,00**, integralizado **à vista, em moeda corrente nacional**, no ato da constituição. O Código Civil proíbe que o capital da LTDA seja integralizado com prestação de serviços (art. 1.055, § 2º). Por isso, o trabalho de desenvolvimento dos fundadores **não** compõe o capital. Esse trabalho é regulado pelo Acordo de Fundadores (Apêndice B) e pela cessão de propriedade intelectual.
 
-| Sócio | GitHub | Quotas | Participação | Capital (R$) | Integralização | Área de atuação |
+| Sócio | GitHub | Quotas | Participação | Capital (R\$) | Integralização | Área de atuação |
 |---|---|---:|---:|---:|---|---|
 | Ezequiel Dominguez Santos | @Ez1309 | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Tecnologia e Produto |
 | Lucas Emanuel Neves de Sousa | @lucasensousa | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Jurídico-societário e Operações |
@@ -99,7 +140,7 @@ O capital social simulado é de **R$ 4.000,00**, dividido em **4.000 quotas de R
 | Anthony Jose da Silva | @AnthonyJSilva03 | 1.000 | 25% | 1.000,00 | Moeda corrente, à vista | Comercial e Financeiro |
 | **Total** | | **4.000** | **100%** | **4.000,00** | | |
 
-> O valor de R$ 4.000,00 é simbólico e cobre as despesas iniciais de abertura e operação enxuta, já que o MVP roda a custo zero (Tópico 22). O capital efetivo seria dimensionado com a estrutura de custos do Tópico 24.
+> O valor de R\$ 4.000,00 é simbólico e cobre as despesas iniciais de abertura e operação enxuta, já que o MVP roda a custo zero (Tópico 22). O capital efetivo seria dimensionado com a estrutura de custos do Tópico 24.
 
 #### Administração
 
@@ -111,7 +152,7 @@ O capital social simulado é de **R$ 4.000,00**, dividido em **4.000 quotas de R
 
 #### Deliberações
 
-Com quatro sócios de 25%, qualquer decisão ordinária ou alteração do contrato social depende de **mais da metade do capital social** (art. 1.076 do Código Civil, com redação dada pela Lei nº 14.451/2022), o que, na nossa divisão societária, equivale na prática a **pelo menos três votos (75%)**. O risco dessa estrutura é o **empate de 2 × 2**. Por isso o Acordo de Fundadores (Apêndice B, cláusula 7) prevê um procedimento de resolução de impasses.
+Com quatro sócios de 25%, qualquer decisão ordinária ou alteração do contrato social depende de **mais da metade do capital social** (art. 1.076 do Código Civil, com redação dada pela Lei nº 14.451/2022), o que, na nossa divisão societária, equivale na prática a **pelo menos três votos (75%)**. O risco dessa estrutura é o **empate de $2 \times 2$**. Por isso o Acordo de Fundadores (Apêndice B, cláusula 7) prevê um procedimento de resolução de impasses.
 
 ---
 
@@ -156,7 +197,7 @@ Fluxo pesquisado nos portais da **JUCEMG**, da **Redesim** (Gov.br) e da **Prefe
 - **Alvará e baixo risco.** A Lei da Liberdade Econômica (Lei nº 13.874/2019) dispensa ou simplifica o licenciamento prévio de atividades de baixo risco. A atividade do Acomoda UFLA é digital, sem atendimento ao público e sem estoque, o que a aproxima dessa categoria. A classificação de risco e a regra para uso de endereço residencial ou de escritório virtual devem ser **confirmadas com a Prefeitura de Lavras** na consulta de viabilidade, pois dependem do zoneamento e da adesão do município ao programa *Redesim + Livre*, da JUCEMG.
 - **Opção pelo Simples Nacional.** Para empresas recém-abertas, a opção deve ser feita no prazo de até **30 dias** contados do último deferimento de inscrição (municipal ou estadual, quando exigidas) e dentro de 180 dias da abertura do CNPJ.
 - **NFS-e.** A Prefeitura de Lavras comunicou que, a partir de 01/01/2026, as notas fiscais de serviço eletrônicas seguem o **padrão nacional**. O credenciamento exige inscrição municipal ativa e, em alguns casos, certificado digital. A emissão simulada da primeira nota está no Tópico 36.
-- **Custos de abertura (a quantificar):** taxa de registro na JUCEMG (conforme tabela vigente), certificado digital e honorários de contador. Esses valores entram na estrutura de custos do Ano 1 (Tópico 24).
+- **Custos de abertura:** taxa de registro na JUCEMG (conforme tabela vigente), certificado digital e honorários/taxas municipais, quantificados em **R\$ 685,00** na estrutura inicial (Tópico 24).
 - **Nome empresarial e sigla "UFLA".** A adoção definitiva do nome empresarial *Acomoda UFLA LTDA* na consulta de viabilidade da JUCEMG e perante o INPI depende de verificação de disponibilidade e de eventual autorização institucional para uso da sigla da universidade, conforme analisado no **Tópico 30** (podendo ser adotada razão social alternativa, como *Acomoda Campus Tecnologia LTDA*, em caso de operação comercial real).
 - **Ordem prática.** Todas as etapas devem ocorrer **depois** da assinatura do Acordo de Fundadores (Apêndice B), para que vesting, cessão de PI e regras de saída já estejam valendo quando a empresa passar a existir.
 
@@ -235,7 +276,7 @@ Caso a marca definitiva avance para registro, o procedimento eletrônico via por
 No ordenamento jurídico brasileiro, programas de computador são protegidos pela **Lei nº 9.609/1998 (Lei do Software)** e, subsidiariamente, pela **Lei nº 9.610/1998 (Lei de Direitos Autorais)**. A proteção nasce automaticamente com a criação do código-fonte e independe de registro prévio, vigorando por **50 anos** contados de 1º de janeiro do ano subsequente à publicação ou criação.
 
 Contudo, para garantir segurança jurídica, prova de anterioridade e facilitar futuras negociações comerciais ou captação de recursos, o plano prevê:
-- **Registro de Programa de Computador no INPI:** Realizado de forma eletrônica mediante geração de resumo digital criptográfico (**hash SHA-512**) do código-fonte e preenchimento de Declaração de Veracidade, sem necessidade de expor publicamente o código-fonte. A taxa oficial de referência do INPI para pessoa física ou microempresa é acessível (~R$ 185,00), com expedição rápida do certificado.
+- **Registro de Programa de Computador no INPI:** Realizado de forma eletrônica mediante geração de resumo digital criptográfico (**hash SHA-512**) do código-fonte e preenchimento de Declaração de Veracidade, sem necessidade de expor publicamente o código-fonte. A taxa oficial de referência do INPI para pessoa física ou microempresa é acessível (~R\$ 185,00), com expedição rápida do certificado.
 - **Titularidade e Cessão Patrimonial (integração com o Apêndice B):** Atualmente, o software desenvolvido na disciplina encontra-se em **cotitularidade** dos quatro fundadores. Em conformidade com a **Cláusula 5 do Acordo de Fundadores Simulado (Apêndice B)**, todos os direitos patrimoniais sobre código-fonte, interfaces, documentação e bases de dados seriam cedidos de forma total, definitiva e irrevogável à **Acomoda UFLA LTDA** no ato de sua constituição, constando a pessoa jurídica como titular no registro junto ao INPI. Ficam preservados os direitos morais de autoria (inalienáveis) e o direito de citação em portfólio individual.
 - **Origem acadêmica:** Conforme registrado na Cláusula 5.5 do Apêndice B, o código foi desenvolvido por iniciativa própria da equipe, em equipamentos pessoais e sem utilização de infraestrutura restrita ou patentes da UFLA; em caso de futura exploração comercial, a política institucional de propriedade intelectual da universidade seria formalmente consultada antes do lançamento.
 
@@ -300,6 +341,141 @@ Como o MVP estático não coleta dados pessoais diretamente, a análise de bases
 
 ---
 
+## 5. Tributação, Comercialização e Estratégia de Mercado
+
+### 5.1. Pesquisa Tributária e Cenários Financeiros (Tópico 34 do Relatório)
+
+#### Enquadramento no Simples Nacional: Anexo III vs. Anexo V e Fator R
+
+Conforme definido na formalização empresarial simulada (Seções 3.1 e 3.3), a **Acomoda UFLA LTDA** enquadra-se como Microempresa (ME) optante pelo **Simples Nacional** (Lei Complementar nº 123/2006), recolhendo IRPJ, CSLL, PIS, Cofins, CPP e ISS em guia única mensal (**DAS**).
+
+A pesquisa tributária sobre os CNAEs selecionados evidencia um ponto crítico de planejamento fiscal para startups de tecnologia e portais:
+
+- **Anexo III (alíquota inicial de $6,0\%$ na 1ª faixa, até R\$ 180.000,00/ano):** Aplicável diretamente a serviços de publicidade e marketing direto (ex.: CNAE `7319-0/03`) e também às atividades de portais na internet (`6319-4/00`) e licenciamento de software (`6203-1/00`) **quando o Fator R for igual ou superior a $28\%$**.
+- **Anexo V (alíquota inicial de $15,5\%$ na 1ª faixa, até R\$ 180.000,00/ano):** Aplicável às atividades intelectuais e de tecnologia (`6319-4/00` e `6203-1/00`) **quando o Fator R for inferior a $28\%$**.
+- **Regra do Fator R:** Calculado pela razão entre a folha de salários/pró-labore (incluindo encargos como INSS e FGTS) e a receita bruta acumulada nos últimos 12 meses:
+  $$\text{Fator R} = \frac{\text{Folha de Salários e Pró-labore (12 meses)}}{\text{Receita Bruta Acumulada (12 meses)}}$$
+
+**Impacto na margem e estratégia tributária:** A diferença entre o Anexo III ($6,0\%$) e o Anexo V ($15,5\%$) representa **$9,5$ pontos percentuais** sobre o faturamento bruto. Na fase inicial sem pró-labore, o faturamento oriundo de ações de marketing direto (`7319-0/03`) tributa diretamente no Anexo III ($6,0\%$), enquanto receitas enquadradas exclusivamente no CNAE de portal (`6319-4/00`) sem folha estariam sujeitas ao Anexo V ($15,5\%$) — caso em que o planejamento via pró-labore mínimo (Cláusula 6ª do Contrato Social) pode ser ativado estrategicamente assim que o faturamento justificar a economia fiscal.
+
+#### Projeção Financeira em 3 Cenários (12 Meses — Ano 1)
+
+A tabela abaixo projeta os primeiros 12 meses de operação comercial considerando o **ticket médio ponderado de R\$ 110,00/mês** (Seção 5.2), custo fixo operacional de **R\$ 350,00/mês** (R\$ 4.200,00/ano, Seção 2.4) e tributação no **Anexo III ($6,0\%$)**, apresentando também a linha de sensibilidade caso toda a receita fosse tributada no **Anexo V ($15,5\%$)**:
+
+| Indicador Financeiro (12 Meses) | Cenário Conservador | Cenário Realista | Cenário Otimista |
+|---|---:|---:|---:|
+| Média de anunciantes B2B ativos/mês | **5** (2 a 8 ao longo do ano) | **12** (4 a 18 ao longo do ano) | **22** (8 a 32 ao longo do ano) |
+| Total de mensalidades faturadas no ano | 60 | 144 | 264 |
+| Ticket médio mensal ponderado | R\$ 110,00 | R\$ 110,00 | R\$ 110,00 |
+| **Receita Bruta Anual** | **R\$ 6.600,00** | **R\$ 15.840,00** | **R\$ 29.040,00** |
+| (-) Impostos Simples Nacional — Anexo III ($6,0\%$) | -R\$ 396,00 | -R\$ 950,40 | -R\$ 1.742,40 |
+| (-) Tarifas de cobrança Pix/Boleto (~$1,5\%$) | -R\$ 99,00 | -R\$ 237,60 | -R\$ 435,60 |
+| **(=) Receita Líquida de Vendas** | **R\$ 6.105,00** | **R\$ 14.652,00** | **R\$ 26.862,00** |
+| (-) Custos Fixos Operacionais ($12 \times \text{R\$ } 350,00$) | -R\$ 4.200,00 | -R\$ 4.200,00 | -R\$ 4.200,00 |
+| **(=) Resultado Líquido Operacional (Anexo III — 6%)** | **+R\$ 1.905,00** | **+R\$ 10.452,00** | **+R\$ 22.662,00** |
+| Margem Líquida Operacional (Anexo III) | **$28,9\%$** | **$66,0\%$** | **$78,0\%$** |
+| *Sensibilidade: Resultado Líquido se Anexo V ($15,5\%$)* | *+R\$ 1.278,00* | *+R\$ 8.947,20* | *+R\$ 19.903,20* |
+
+> **Análise de sustentabilidade:** Mesmo no **Cenário Conservador** (média de apenas 5 anunciantes/mês), a operação gera superávit líquido de **R\$ 1.905,00** no Ano 1, valor suficiente para amortizar integralmente o investimento inicial de abertura (**R\$ 685,00**) e manter caixa positivo sem necessidade de aportes adicionais dos sócios.
+
+---
+
+### 5.2. Precificação e Modelo de Cobrança (Tópico 35 do Relatório)
+
+Em estrita coerência com o **1º Pivô** documentado na Seção 6.4, o modelo de monetização elimina qualquer barreira financeira para estudantes e concentra a geração de receita na venda de visibilidade hiperlocal para estabelecimentos comerciais de Lavras/MG.
+
+#### Estrutura de planos e preços
+
+| Público / Plano | Valor Mensal | Entregáveis e Posicionamento na Plataforma | Perfil-Alvo |
+|---|---:|---|---|
+| **Estudantes (Buscadores e Repúblicas/Proprietários)** | **R\$ 0,00 (Gratuito)** | Busca ilimitada, filtros cruzados, comparação de custos totais, publicação gratuita de vagas e botão direto para WhatsApp. | Estudantes da UFLA e ofertantes de moradia em Lavras. |
+| **Plano Destaque Bairro (B2B)** | **R\$ 79,90/mês** | Card patrocinado discreto na listagem principal de vagas, selo *"Parceiro Local"* e botão de contato direto via WhatsApp ou Instagram. | Padarias, marmitarias, academias, papelarias e lavanderias de bairro. |
+| **Plano Parceiro Campus (B2B)** | **R\$ 149,90/mês** | Todos os benefícios do plano anterior + banner contextual dentro da tela de detalhes das vagas de bairros próximos + espaço para **cupom de desconto exclusivo** para estudantes UFLA. | Provedores de internet fibra, empresas de frete/mudança, móveis usados e imobiliárias/seguradoras locais. |
+| **Pacote Semestral Volta às Aulas (B2B)** | **R\$ 389,70 / trimestre** *(equiv. R\$ 129,90/mês)* | Cobertura completa do Plano Parceiro Campus durante os 3 meses de pico de ingresso (SISU/PAS e início de semestre), com desconto de ~$13\%$. | Comércios com alta demanda sazonal de instalação de calouros. |
+
+*(Nota metodológica: o ticket médio de **R\$ 110,00/mês** utilizado nas projeções das Seções 2.4 e 5.1 reflete um mix conservador de ~$57\%$ de assinantes no Plano Destaque Bairro e ~$43\%$ no Plano Parceiro Campus.)*
+
+#### Meios de pagamento e cobrança
+
+- **Cobrança recorrente digital:** Emissão mensal via gateway brasileiro de baixo custo (ex.: **Asaas** ou **Mercado Pago**), utilizando **Pix (QR Code / Pix Copia e Cola)** ou **boleto bancário** com envio automático por e-mail e WhatsApp.
+- **Ausência de fidelidade abusiva:** Contratos mensais com renovação automática e cancelamento simples mediante aviso prévio de 15 dias, reduzindo a resistência de adesão do pequeno comerciante local.
+
+---
+
+### 5.3. Simulação da Primeira Operação Comercial (Tópico 36 do Relatório)
+
+Para validar a operacionalização comercial e fiscal do negócio, simula-se o fluxo completo da primeira venda B2B para um cliente local fictício representativo de Lavras/MG: **UaiNet Fibra Lavras LTDA** (provedor regional de internet banda larga).
+
+1. **Abordagem e apresentação de valor:** O sócio responsável pela área comercial (Anthony) visita o estabelecimento e apresenta o mídia kit do **Acomoda UFLA**, destacando o mercado de **7.207 estudantes migrantes da UFLA** (com ~1.135 novos calouros por semestre que precisam contratar internet logo na primeira semana de mudança para repúblicas e apartamentos).
+2. **Aceite e escolha do plano:** O gestor comercial do provedor opta pelo **Plano Parceiro Campus (R\$ 149,90/mês)**, oferecendo um cupom promocional (`CALOUROUFLA` — isenção de taxa de instalação) exibido na página de detalhes das vagas dos bairros Centro, Aquenta Sol e Jardim Floresta.
+3. **Formalização:** Envio e aceite eletrônico de **Termo de Veiculação Publicitária** de 1 página (contendo prazo, arte fornecida pelo anunciante, link de destino e cláusula de conformidade com a LGPD).
+4. **Faturamento e recebimento via Pix:** Geração de cobrança no valor de **R\$ 149,90** via gateway; o cliente efetua o pagamento instantâneo via **Pix** para a conta jurídica da **Acomoda UFLA LTDA** (liquidação em D+0, com tarifa estimada de R\$ 1,49).
+5. **Emissão simulada de NFS-e e apuração do DAS:**
+   - Em conformidade com o **padrão nacional de NFS-e** adotado pela Prefeitura Municipal de Lavras a partir de 01/01/2026 (Seção 3.4), a empresa emite a Nota Fiscal de Serviços Eletrônica discriminando: *"Veiculação de material publicitário digital e divulgação de oferta promocional em portal na internet — Plano Parceiro Campus (competência mensal)"*, vinculada ao CNAE `6319-4/00` / `7319-0/99`, no valor bruto de **R\$ 149,90**.
+   - Na apuração mensal pelo **Simples Nacional (Anexo III — alíquota de $6,0\%$)**, o tributo devido sobre esta operação na guia **DAS** é de:
+     $$149,90 \times 0,06 = \mathbf{\text{R\$ } 8,99}$$
+     resultando em margem líquida direta de **R\$ 139,42** após imposto e tarifa bancária.
+6. **Ativação e relatório de entrega:** O banner com o cupom é publicado na plataforma no mesmo dia e, ao final de 30 dias, o anunciante recebe um relatório objetivo contendo o total de visualizações e cliques no botão do cupom/WhatsApp para comprovar o retorno do investimento (ROI) e garantir a renovação.
+
+---
+
+### 5.4. Estratégia Inicial de Entrada no Mercado — Go-to-Market (Tópico 37 do Relatório)
+
+Por tratar-se de uma plataforma multilateral com dois lados interdependentes (estudantes/vagas e anunciantes B2B), a estratégia de *Go-to-Market* (GTM) foi desenhada para concentrar esforços nos **dois picos semestrais do calendário acadêmico da UFLA** (chamadas do SISU/PAS e início das aulas):
+
+#### Frente 1 — Aquisição de Estudantes e Vagas (Oferta e Demanda)
+
+- **Ativação nos grupos de calouros (WhatsApp e Instagram):** Divulgação coordenada nos grupos oficiais e informais de ingressantes de cada curso da UFLA logo após a divulgação das listas de aprovados, posicionando o link do portal como guia gratuito de moradia com custos transparentes.
+- **Parcerias estudantis institucionais:** Articulação com o **Diretório Central dos Estudantes (DCE)**, **Centros Acadêmicos (CAs)** e **Atléticas** para compartilhamento nos canais de recepção de calouros (*Trote Solidário* / semanas de acolhimento).
+- **Ações físicas de baixo custo no campus:** Fixação de cartazes informativos com **QR Code** nos murais autorizados do Restaurante Universitário (RU), Centro de Convivência e pavilhões de aula, direcionando diretamente para o catálogo filtrado.
+- **Captação ativa de repúblicas:** Mapeamento e cadastro assistido das 30 primeiras vagas reais junto a repúblicas tradicionais e grupos de repasse de vagas de Lavras antes do pico de matrícula, garantindo oferta inicial relevante desde o primeiro dia.
+
+#### Frente 2 — Aquisição dos Primeiros Anunciantes B2B Locais
+
+- **Prospecção consultiva presencial (*porta a porta*) + WhatsApp:** Visita direta a **20 comércios estratégicos** localizados nos principais corredores universitários de Lavras (Trevo da UFLA, Centro, Aquenta Sol e Jardim Floresta).
+- **Oferta de *Early Adopter* (30 dias gratuitos):** Concessão de **1 mês gratuito** do Plano Destaque Bairro para os 10 primeiros comércios parceiros em troca de autorização de uso da marca como caso inicial, validação de métricas de cliques e depoimento comercial — eliminando o risco percebido pelo lojista antes da primeira cobrança recorrente.
+
+---
+
+### 5.5. Métricas (Tópico 38 do Relatório)
+
+Para acompanhar a tração do produto, o equilíbrio entre oferta e demanda e a saúde financeira do modelo B2B, definem-se os seguintes indicadores-chave de desempenho (**KPIs**):
+
+| Categoria | Métrica (KPI) | Fórmula / Forma de Mensuração | Meta Inicial (Ano 1) |
+|---|---|---|---|
+| **Produto** | **CTR do Botão WhatsApp** (*Click-Through Rate*) | $\frac{\text{Cliques em "Chamar no WhatsApp"}}{\text{Visualizações únicas de vagas}} \times 100$ | **$\ge 18\%$** |
+| **Produto** | **Taxa de Uso de Filtros** | $\frac{\text{Sessões com aplicação de } \ge 1 \text{ filtro}}{\text{Total de sessões no portal}} \times 100$ | **$\ge 55\%$** |
+| **Crescimento** | **MAU** (*Monthly Active Users*) | Total de estudantes únicos que acessam a plataforma no mês (pico semestral) | **350 a 500 MAU** nos meses de pico |
+| **Crescimento** | **Liquidez de Vagas Ativas** | Número de vagas reais ativas e verificadas disponíveis por semestre | **$\ge 40$ vagas ativas/semestre** |
+| **Negócio B2B** | **MRR** (*Monthly Recurring Revenue*) | $\sum (\text{Assinaturas B2B ativas no mês} \times \text{Ticket do plano})$ | **R\$ 1.320,00/mês** (média Cenário Realista) |
+| **Negócio B2B** | **CAC** (*Customer Acquisition Cost*) | $\frac{\text{Gastos com vendas e marketing B2B no período}}{\text{Novos anunciantes B2B convertidos}}$ | **$\le \text{R\$ } 60,00$** (prospecção direta dos sócios) |
+| **Negócio B2B** | **Churn Mensal B2B** | $\frac{\text{Anunciantes B2B cancelados no mês}}{\text{Total de anunciantes ativos no início do mês}} \times 100$ | **$\le 8\%/\text{mês}$** (retenção média $\ge 12$ meses) |
+| **Negócio B2B** | **LTV e Relação LTV/CAC** | $\text{LTV} = \frac{\text{Ticket Médio } \times \text{ Margem Bruta}}{\text{Churn Mensal}}$ | **LTV $\approx$ R\$ 1.270,00** ($\text{LTV/CAC} > 20\times$) |
+
+---
+
+### 5.6. Riscos e Limitações (Tópico 39 do Relatório)
+
+#### Matriz de Riscos do Empreendimento
+
+| Risco Mapeado | Categoria | Probabilidade | Impacto | Estratégia de Prevenção e Mitigação |
+|---|---|---|---|---|
+| **1. Sazonalidade acadêmica e desintermediação** (queda de acessos entre semestres e contato direto fora da plataforma) | Mercado / Operacional | **Alta** | **Médio** | Concentrar aquisição e pacotes comerciais (trimestrais/semestrais) nos picos SISU/PAS; manter valor contínuo fora do pico por meio de cupons recorrentes de comércios locais e vagas de transferência/intercâmbio. |
+| **2. Anúncios falsos, desatualizados ou golpes de "falsa caução"** | Operacional / Jurídico | **Média** | **Alto** | Exigir autenticação futura via e-mail institucional `@ufla.br` para ofertantes estudantis; exibir alerta permanente de segurança na interface contra depósitos antecipados; manter botão de denúncia rápida e expiração automática de anúncios após 30 dias sem confirmação. |
+| **3. Problema do "ovo e da galinha" (*cold start* bilateral)** | Mercado | **Média** | **Alto** | Cadastrar manualmente as primeiras 30 vagas antes do lançamento público; oferecer 30 dias gratuitos (*early adopter*) para os primeiros 10 comércios B2B gerarem prova social sem risco. |
+| **4. Restrição legal ao uso da sigla "UFLA" no registro de marca** | Jurídico / PI | **Alta** | **Médio** | Conforme diagnosticado na pesquisa real no INPI (Seção 4.1, art. 124, IV, da Lei nº 9.279/1996), solicitar autorização formal via Nintec/UFLA ou migrar a marca comercial para ***Acomoda Campus*** ou ***Acomoda Lavras*** antes de eventual operação empresarial. |
+| **5. Enquadramento tributário desfavorável no Anexo V ($15,5\%$)** | Financeiro / Fiscal | **Média** | **Baixo** | Estruturar o faturamento segregando serviços de marketing direto (Anexo III — $6\%$) e monitorar mensalmente o Fator R ($\ge 28\%$) junto à contabilidade assim que a receita comportar pró-labore. |
+
+#### Limitações atuais do MVP
+
+Para manter transparência técnica e acadêmica, registram-se as principais limitações do protótipo funcional atual (`https://ez1309.github.io/empreendedorismo/`), já mapeadas para evolução no roadmap (Tópico 42):
+
+- **Base de anúncios estática (`vagas_mock.json`):** O MVP opera sem banco de dados e sem painel de autoatendimento (*self-service*) para que repúblicas e proprietários publiquem ou editem suas próprias vagas em tempo real.
+- **Ausência de autenticação institucional:** Ainda não há login via `@ufla.br` ou verificação automatizada de vínculo dos anunciantes, recurso previsto para a fase comercial em Supabase/PostgreSQL.
+- **Módulo visual de anúncios B2B não codificado na interface:** Embora a monetização B2B hiperlocal esteja modelada e precificada nesta entrega, os espaços visuais de banners e cupons de parceiros ainda não foram incorporados ao layout público do MVP.
+
+---
+
 ## 6. Governança, Ética, IA e Registro de Contribuições
 
 ### 6.1. Privacidade, Segurança, Acessibilidade e Ética (Tópico 40 do Relatório)
@@ -327,20 +503,20 @@ A paleta oficial do MVP (`frontend/src/context/ThemeContext.jsx`) foi concebida 
 
 | Modo | Combinação de Cores (Elemento / Fundo) | Hexadecimal | Razão de Contraste | Nível WCAG 2.1 |
 |---|---|---|---:|---|
-| **Light** | Texto principal sobre fundo da página (`bg`) | `#19261E` em `#FAFAFF` | **15,09:1** | **AAA** (≥ 7,0:1) |
-| **Light** | Texto principal sobre cards (`cardBg`) | `#19261E` em `#FFFFFF` | **15,70:1** | **AAA** (≥ 7,0:1) |
-| **Light** | Subtexto sobre cards (`subtext`) | `#4D6154` em `#FFFFFF` | **6,66:1** | **AA** (≥ 4,5:1) |
-| **Light** | Texto branco sobre Verde UFLA (`heroBg` / `primary`) | `#FFFFFF` em `#006B3E` | **6,62:1** | **AA** (≥ 4,5:1) |
-| **Light** | Subtexto do banner sobre Verde UFLA (`heroSubtext`) | `#D1EAD9` em `#006B3E` | **5,20:1** | **AA** (≥ 4,5:1) |
-| **Light** | Texto de badge secundário (`secondaryText` / `secondaryBg`) | `#006B3E` em `#E8F5E9` | **5,88:1** | **AA** (≥ 4,5:1) |
-| **Light** | Texto de destaque (`accentText` / `accentBg`) | `#3B5905` em `#F1F8E3` | **7,37:1** | **AAA** (≥ 7,0:1) |
-| **Dark** | Texto principal sobre fundo noturno (`bg`) | `#FAFAFF` em `#171825` | **16,91:1** | **AAA** (≥ 7,0:1) |
-| **Dark** | Texto principal sobre cards (`cardBg`) | `#FAFAFF` em `#23253A` | **14,45:1** | **AAA** (≥ 7,0:1) |
-| **Dark** | Subtexto sobre cards (`subtext`) | `#9AA0B8` em `#23253A` | **5,79:1** | **AA** (≥ 4,5:1) |
-| **Dark** | Subtexto do banner sobre Space Indigo (`heroSubtext`) | `#A7B6C8` em `#1F2136` | **7,65:1** | **AAA** (≥ 7,0:1) |
-| **Dark** | Texto escuro sobre botão primário (`primaryText` / `primary`) | `#151722` em `#78C295` | **8,45:1** | **AAA** (≥ 7,0:1) |
-| **Dark** | Texto de badge escuro (`secondaryText` / `secondaryBg`) | `#A3D9B5` em `#22322A` | **8,44:1** | **AAA** (≥ 7,0:1) |
-| **Dark** | Texto branco sobre botão WhatsApp (`whatsappText` / `whatsappBtn`) | `#FFFFFF` em `#4A9C6D` | **3,35:1** | **AA Large** (≥ 3,0:1; ponto de melhoria) |
+| **Light** | Texto principal sobre fundo da página (`bg`) | `#19261E` em `#FAFAFF` | **15,09:1** | **AAA** ($\ge 7,0:1$) |
+| **Light** | Texto principal sobre cards (`cardBg`) | `#19261E` em `#FFFFFF` | **15,70:1** | **AAA** ($\ge 7,0:1$) |
+| **Light** | Subtexto sobre cards (`subtext`) | `#4D6154` em `#FFFFFF` | **6,66:1** | **AA** ($\ge 4,5:1$) |
+| **Light** | Texto branco sobre Verde UFLA (`heroBg` / `primary`) | `#FFFFFF` em `#006B3E` | **6,62:1** | **AA** ($\ge 4,5:1$) |
+| **Light** | Subtexto do banner sobre Verde UFLA (`heroSubtext`) | `#D1EAD9` em `#006B3E` | **5,20:1** | **AA** ($\ge 4,5:1$) |
+| **Light** | Texto de badge secundário (`secondaryText` / `secondaryBg`) | `#006B3E` em `#E8F5E9` | **5,88:1** | **AA** ($\ge 4,5:1$) |
+| **Light** | Texto de destaque (`accentText` / `accentBg`) | `#3B5905` em `#F1F8E3` | **7,37:1** | **AAA** ($\ge 7,0:1$) |
+| **Dark** | Texto principal sobre fundo noturno (`bg`) | `#FAFAFF` em `#171825` | **16,91:1** | **AAA** ($\ge 7,0:1$) |
+| **Dark** | Texto principal sobre cards (`cardBg`) | `#FAFAFF` em `#23253A` | **14,45:1** | **AAA** ($\ge 7,0:1$) |
+| **Dark** | Subtexto sobre cards (`subtext`) | `#9AA0B8` em `#23253A` | **5,79:1** | **AA** ($\ge 4,5:1$) |
+| **Dark** | Subtexto do banner sobre Space Indigo (`heroSubtext`) | `#A7B6C8` em `#1F2136` | **7,65:1** | **AAA** ($\ge 7,0:1$) |
+| **Dark** | Texto escuro sobre botão primário (`primaryText` / `primary`) | `#151722` em `#78C295` | **8,45:1** | **AAA** ($\ge 7,0:1$) |
+| **Dark** | Texto de badge escuro (`secondaryText` / `secondaryBg`) | `#A3D9B5` em `#22322A` | **8,44:1** | **AAA** ($\ge 7,0:1$) |
+| **Dark** | Texto branco sobre botão WhatsApp (`whatsappText` / `whatsappBtn`) | `#FFFFFF` em `#4A9C6D` | **3,35:1** | **AA Large** ($\ge 3,0:1$; ponto de melhoria) |
 
 **Boas práticas já implementadas e melhorias mapeadas:**
 - **Já implementado:** Atributos `alt` descritivos nas imagens dos imóveis (`VagaCard.jsx`, `VagaModal.jsx`, `VagaDetalhes.jsx`), `aria-label="Alternar tema claro e escuro"` no botão de alternância de tema (`Header.jsx`), suporte a tipografia legível (`Inter`) e layout responsivo para dispositivos móveis.
@@ -381,9 +557,9 @@ A rastreabilidade das entregas foi mantida via histórico de commits, branches e
 
 ### 6.4. Registro Formal dos Pivôs do Projeto (Seção 10 da Especificação)
 
-| Etapa do Pivô | 1º Pivô — Modelo de Receita (Entrega 2 → 3) | 2º Pivô — Arquitetura Técnica do MVP (Entrega 3 → 4) |
+| Etapa do Pivô | 1º Pivô — Modelo de Receita (Entrega 2 $\to$ 3) | 2º Pivô — Arquitetura Técnica do MVP (Entrega 3 $\to$ 4) |
 |---|---|---|
-| **1. Hipótese original** | Estudantes que ofertam vagas/repasse pagariam uma pequena taxa (R$ 5–10) para destacar anúncios e reduzir vacância. | O MVP seria construído com backend em Java/Spring Boot + PostgreSQL (Render/Supabase) consumido via Axios pelo React. |
+| **1. Hipótese original** | Estudantes que ofertam vagas/repasse pagariam uma pequena taxa (R\$ 5–10) para destacar anúncios e reduzir vacância. | O MVP seria construído com backend em Java/Spring Boot + PostgreSQL (Render/Supabase) consumido via Axios pelo React. |
 | **2. Evidências coletadas** | Questionário da Entrega 2 (13 respostas): apenas ~31% ofertaram vagas e metade preencheu o quarto em menos de 1 semana gratuitamente via WhatsApp/indicações. | Cronograma curto até a Entrega 4 (2 semanas), escopo MoSCoW já prevendo dados mockados e risco de *cold start* em servidores gratuitos. |
 | **3. Resultado observado** | Hipótese de cobrança estudante-para-estudante mostrou-se inconclusiva nesta amostra. | Construir backend e banco em nuvem apenas para servir dados estáticos consumiria tempo sem agregar valor ao teste da hipótese central. |
 | **4. Aprendizado** | Cobrar estudantes criaria atrito na adoção inicial e prejudicaria o efeito de rede em um mercado local. | Para validar transparência financeira e *fit* cultural, um frontend rápido com dados estruturados em JSON entrega exatamente a mesma experiência ao testador. |
@@ -422,9 +598,9 @@ resolvem constituir uma **Sociedade Empresária Limitada**, regida pelos arts. 1
 3.1. A sociedade inicia suas atividades na data do arquivamento deste contrato na Junta Comercial e tem prazo de duração indeterminado.
 
 **CLÁUSULA 4ª — CAPITAL SOCIAL E QUOTAS**
-4.1. O capital social é de **R$ 4.000,00 (quatro mil reais)**, dividido em **4.000 (quatro mil) quotas** no valor nominal de R$ 1,00 (um real) cada, totalmente subscrito e integralizado neste ato, em moeda corrente nacional, assim distribuído:
+4.1. O capital social é de **R\$ 4.000,00 (quatro mil reais)**, dividido em **4.000 (quatro mil) quotas** no valor nominal de R\$ 1,00 (um real) cada, totalmente subscrito e integralizado neste ato, em moeda corrente nacional, assim distribuído:
 
-| Sócio | Quotas | Valor (R$) | Participação |
+| Sócio | Quotas | Valor (R\$) | Participação |
 |---|---:|---:|---:|
 | Ezequiel Dominguez Santos | 1.000 | 1.000,00 | 25% |
 | Lucas Emanuel Neves de Sousa | 1.000 | 1.000,00 | 25% |
@@ -521,7 +697,7 @@ Testemunhas: 1) ______________________ (CPF 444.444.444-44) 2) _________________
 
 2.1. As quotas de cada Fundador ficam sujeitas a **vesting reverso**: são subscritas e integralizadas desde o início, mas **só se consolidam definitivamente** de forma gradual, conforme o tempo de permanência e contribuição.
 2.2. **Prazo de vesting: 36 (trinta e seis) meses**, contados da data de constituição da Sociedade (a "**Data-Base**").
-2.3. **Cliff de 6 (seis) meses:** antes de completar 6 meses a partir da Data-Base, nenhuma quota se consolida. Ao completar o cliff, consolidam-se **6/36 (16,67%)** das quotas do Fundador. Após isso, consolida-se **1/36 por mês**, até a totalidade.
+2.3. **Cliff de 6 (seis) meses:** antes de completar 6 meses a partir da Data-Base, nenhuma quota se consolida. Ao completar o cliff, consolidam-se **$6/36$ ($16,67\%$)** das quotas do Fundador. Após isso, consolida-se **$1/36$ por mês**, até a totalidade.
 2.4. As quotas ainda não consolidadas (as "**Quotas Não Consolidadas**") ficam sujeitas à **opção de compra** da cláusula 4, e o Fundador mantém os direitos políticos e econômicos sobre elas enquanto permanecer na Sociedade.
 2.5. **Aceleração:** em caso de venda da Sociedade ou de seu controle a terceiro, ou de dissolução do projeto por decisão unânime, as quotas remanescentes se consolidam integralmente.
 2.6. **Licença acadêmica:** o afastamento por intercâmbio, estágio obrigatório ou licença de saúde, devidamente comunicado e de até 6 meses, **não** interrompe o vesting. O que exceder será deliberado pelos demais Fundadores.
@@ -529,10 +705,10 @@ Testemunhas: 1) ______________________ (CPF 444.444.444-44) 2) _________________
 | Tempo desde a Data-Base | Quotas consolidadas (de 1.000 por Fundador) |
 |---|---:|
 | Antes de 6 meses | 0 |
-| 6 meses (cliff) | 167 (16,67%) |
-| 12 meses | 333 (33,33%) |
-| 24 meses | 667 (66,67%) |
-| 36 meses | 1.000 (100%) |
+| 6 meses (cliff) | 167 ($16,67\%$) |
+| 12 meses | 333 ($33,33\%$) |
+| 24 meses | 667 ($66,67\%$) |
+| 36 meses | 1.000 ($100\%$) |
 
 **CLÁUSULA 3 — SAÍDA DO FUNDADOR: *GOOD LEAVER* E *BAD LEAVER***
 
@@ -545,7 +721,7 @@ Testemunhas: 1) ______________________ (CPF 444.444.444-44) 2) _________________
 
 | Hipótese | Quotas Não Consolidadas | Quotas já consolidadas |
 |---|---|---|
-| ***Good leaver*** | Compra pelo **valor nominal** (R$ 1,00 por quota) | O Fundador **mantém** as quotas consolidadas ou as vende pelo **valor justo**, a seu critério e respeitada a preferência dos demais |
+| ***Good leaver*** | Compra pelo **valor nominal** (R\$ 1,00 por quota) | O Fundador **mantém** as quotas consolidadas ou as vende pelo **valor justo**, a seu critério e respeitada a preferência dos demais |
 | ***Bad leaver*** | Compra pelo **valor nominal** | Compra com **deságio de 50%** sobre o valor justo |
 
 4.2. **Valor justo:** apurado por balanço de determinação ou, se discutido, por avaliador independente escolhido de comum acordo, cujos custos serão divididos entre as partes.
@@ -568,7 +744,7 @@ Testemunhas: 1) ______________________ (CPF 444.444.444-44) 2) _________________
 
 **CLÁUSULA 7 — RESOLUÇÃO DE IMPASSES (*DEADLOCK*)**
 
-7.1. Com quatro sócios de 25% cada, pode ocorrer empate de 2 × 2 em decisões relevantes. Nesse caso, seguem-se, em ordem:
+7.1. Com quatro sócios de 25% cada, pode ocorrer empate de $2 \times 2$ em decisões relevantes. Nesse caso, seguem-se, em ordem:
    a) **Reunião de conciliação** entre os Fundadores, em até 7 dias;
    b) persistindo o empate, **mediação** com mediador independente (Lei nº 13.140/2015), em até 30 dias;
    c) persistindo, se a decisão for essencial à continuidade da empresa, qualquer lado poderá oferecer a compra das quotas do outro (**cláusula de compra e venda forçada**): o lado ofertante indica um preço por quota, e o outro lado decide, em 15 dias, se **compra ou vende** ao mesmo preço;
