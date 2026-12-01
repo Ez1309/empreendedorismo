@@ -2,9 +2,9 @@
 
 ## 1. Identificação do Grupo e Links Oficiais
 
-| Nome do Empreendimento | Link do Repositório | Link do MVP (Deploy) |
-|---|---|---|
-| Acomoda UFLA | https://github.com/Ez1309/empreendedorismo | https://ez1309.github.io/empreendedorismo/ |
+| Nome do Empreendimento | Link do Repositório | Link do MVP (Deploy) | Vídeo Pitch (YouTube) |
+|---|---|---|---|
+| Acomoda UFLA | https://github.com/Ez1309/empreendedorismo | https://ez1309.github.io/empreendedorismo/ | https://youtu.be/E4nFfoEcATo |
 
 | Integrantes | Usuário no GitHub | Papel Principal na Entrega 5 |
 |---|---|---|

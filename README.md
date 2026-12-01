@@ -4,7 +4,10 @@
 > Trabalho Prático Incremental da disciplina **Empreendedorismo em Sistemas de Informação (2026/2)** — DCC/UFLA.
 
 - **Aplicação em produção (MVP):** [https://ez1309.github.io/empreendedorismo/](https://ez1309.github.io/empreendedorismo/)
-- **Situação atual do projeto:** MVP funcional hospedado e validado (Entregas 1 a 4 concluídas); em fase final de consolidação da Entrega 5, Relatório Final e Pitch.
+- **Apresentação final em vídeo (YouTube):** [https://youtu.be/E4nFfoEcATo](https://youtu.be/E4nFfoEcATo)
+- **Relatório Final (PDF):** [`docs/relatorio-final/relatorio-final-acomoda-ufla.pdf`](docs/relatorio-final/relatorio-final-acomoda-ufla.pdf)
+- **Slides do Pitch (PDF):** [`docs/apresentacao/pitch-acomoda-ufla.pdf`](docs/apresentacao/pitch-acomoda-ufla.pdf)
+- **Situação atual do projeto:** Concluído (Entregas 1 a 5, MVP funcional hospedado, Relatório Final em PDF e Vídeo Pitch publicados).
 
 ---
 
